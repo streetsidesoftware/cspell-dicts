@@ -83,6 +83,7 @@ package,count
 @alifd/sassdoc-parser,1
 @alifd/stylelint-config-next,1
 @alifd/validate,1
+@all-contributors/cli,1
 @amaui/ui-react,1
 @ampproject/rollup-plugin-closure-compiler,1
 @ampproject/toolbox-optimizer,1
@@ -189,6 +190,7 @@ package,count
 @appium/base-driver,1
 @appium/base-plugin,1
 @appium/docutils,1
+@appium/http-server,1
 @appium/logger,3
 @appium/schema,2
 @appium/support,3
@@ -318,7 +320,7 @@ package,count
 @babel/code-frame,16
 @babel/compat-data,3
 @babel/core,262
-@babel/eslint-parser,35
+@babel/eslint-parser,34
 @babel/eslint-plugin,2
 @babel/generator,11
 @babel/helper-check-duplicate-nodes,1
@@ -345,7 +347,6 @@ package,count
 @babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining,1
 @babel/plugin-bugfix-v8-static-class-fields-redefine-readonly,1
 @babel/plugin-external-helpers,8
-@babel/plugin-proposal-async-generator-functions,1
 @babel/plugin-proposal-class-properties,35
 @babel/plugin-proposal-decorators,13
 @babel/plugin-proposal-do-expressions,2
@@ -354,7 +355,7 @@ package,count
 @babel/plugin-proposal-function-bind,4
 @babel/plugin-proposal-nullish-coalescing-operator,4
 @babel/plugin-proposal-numeric-separator,3
-@babel/plugin-proposal-object-rest-spread,27
+@babel/plugin-proposal-object-rest-spread,26
 @babel/plugin-proposal-optional-catch-binding,3
 @babel/plugin-proposal-optional-chaining,8
 @babel/plugin-proposal-optional-chaining-assign,1
@@ -378,7 +379,7 @@ package,count
 @babel/plugin-syntax-pipeline-operator,1
 @babel/plugin-syntax-typescript,1
 @babel/plugin-transform-arrow-functions,4
-@babel/plugin-transform-async-generator-functions,3
+@babel/plugin-transform-async-generator-functions,2
 @babel/plugin-transform-async-to-generator,2
 @babel/plugin-transform-block-scoped-functions,1
 @babel/plugin-transform-block-scoping,6
@@ -402,7 +403,7 @@ package,count
 @babel/plugin-transform-logical-assignment-operators,2
 @babel/plugin-transform-member-expression-literals,5
 @babel/plugin-transform-modules-amd,3
-@babel/plugin-transform-modules-commonjs,20
+@babel/plugin-transform-modules-commonjs,17
 @babel/plugin-transform-modules-systemjs,2
 @babel/plugin-transform-modules-umd,2
 @babel/plugin-transform-named-capturing-groups-regex,1
@@ -428,7 +429,7 @@ package,count
 @babel/plugin-transform-regenerator,2
 @babel/plugin-transform-regexp-modifiers,1
 @babel/plugin-transform-reserved-words,1
-@babel/plugin-transform-runtime,38
+@babel/plugin-transform-runtime,37
 @babel/plugin-transform-shorthand-properties,2
 @babel/plugin-transform-spread,2
 @babel/plugin-transform-sticky-regex,1
@@ -439,7 +440,7 @@ package,count
 @babel/plugin-transform-unicode-property-regex,2
 @babel/plugin-transform-unicode-regex,1
 @babel/plugin-transform-unicode-sets-regex,1
-@babel/polyfill,20
+@babel/polyfill,19
 @babel/preset-env,190
 @babel/preset-es2015,1
 @babel/preset-flow,8
@@ -447,7 +448,7 @@ package,count
 @babel/preset-react,51
 @babel/preset-stage-0,3
 @babel/preset-typescript,51
-@babel/register,42
+@babel/register,40
 @babel/runtime,79
 @babel/runtime-corejs3,5
 @babel/standalone,1
@@ -482,7 +483,7 @@ package,count
 @blazediff/core,1
 @bokub/prettier-config,1
 @bomb.sh/tab,1
-@borderless/ts-scripts,7
+@borderless/ts-scripts,9
 @boringnode/encryption,1
 @brettz9/node-static,1
 @browserbasehq/sdk,1
@@ -538,7 +539,7 @@ package,count
 @changesets/assemble-release-plan,1
 @changesets/changelog-git,1
 @changesets/changelog-github,11
-@changesets/cli,43
+@changesets/cli,44
 @changesets/color,1
 @changesets/config,1
 @changesets/errors,1
@@ -783,6 +784,9 @@ package,count
 @date-io/dayjs,1
 @date-vir/duration,2
 @debitoor/eslint-config-debitoor,1
+@deepseek-ai/dsh-host-directory-picker-browse,1
+@deepseek-ai/dsh-tool-ask-user,1
+@deepseek-ai/dsh-tool-present,1
 @definitelytyped/dtslint,2
 @definitelytyped/header-parser,2
 @definitelytyped/typescript-versions,2
@@ -929,7 +933,7 @@ package,count
 @eslint-community/eslint-plugin-eslint-comments,11
 @eslint-community/eslint-utils,12
 @eslint-community/regexpp,4
-@eslint-react/eslint-plugin,4
+@eslint-react/eslint-plugin,5
 @eslint/compat,18
 @eslint/config-array,1
 @eslint/config-helpers,1
@@ -937,8 +941,8 @@ package,count
 @eslint/core,6
 @eslint/css,2
 @eslint/css-tree,1
-@eslint/eslintrc,27
-@eslint/js,127
+@eslint/eslintrc,26
+@eslint/js,130
 @eslint/json,7
 @eslint/markdown,9
 @eslint/plugin-kit,2
@@ -1115,8 +1119,8 @@ package,count
 @hapi/wreck,2
 @happy-dom/global-registrator,2
 @headlessui/react,5
-@headlessui/tailwindcss,1
-@headlessui/vue,1
+@headlessui/tailwindcss,2
+@headlessui/vue,2
 @heroicons/react,1
 @hey-api/types,1
 @hirez_io/observer-spy,1
@@ -1200,7 +1204,7 @@ package,count
 @internal/test-utils,3
 @internal/types-builder,1
 @internal/voice,1
-@internationalized/date,1
+@internationalized/date,2
 @internationalized/number,1
 @intlayer/backend-contract,1
 @intlayer/config,2
@@ -1214,7 +1218,8 @@ package,count
 @inversifyjs/common,1
 @inversifyjs/container,1
 @inversifyjs/core,1
-@inversifyjs/eslint-plugin-require-extensions,1
+@inversifyjs/foundation-oxfmt-config,1
+@inversifyjs/foundation-oxlint-config,1
 @ionic/cli-framework,2
 @ionic/cli-framework-output,2
 @ionic/cli-framework-prompts,2
@@ -1304,7 +1309,7 @@ package,count
 @jridgewell/remapping,6
 @jridgewell/source-map,1
 @jridgewell/sourcemap-codec,7
-@jridgewell/trace-mapping,10
+@jridgewell/trace-mapping,11
 @js-temporal/polyfill,2
 @jsdevtools/ez-spawn,1
 @jsdoc/salty,1
@@ -1592,6 +1597,7 @@ package,count
 @nuxt/eslint-config,1
 @nuxt/fonts,1
 @nuxt/icon,1
+@nuxt/image,1
 @nuxt/kit,1
 @nuxt/module-builder,1
 @nuxt/schema,1
@@ -1962,7 +1968,7 @@ package,count
 @platejs/utils,1
 @platformatic/kafka,1
 @playwright/experimental-ct-react,2
-@playwright/test,33
+@playwright/test,34
 @pm2/js-api,1
 @pm2/pm2-version-check,1
 @pmmmwh/react-refresh-webpack-plugin,6
@@ -2134,7 +2140,7 @@ package,count
 @redux-saga/core,1
 @reduxjs/toolkit,5
 @release-it-plugins/lerna-changelog,1
-@release-it/conventional-changelog,9
+@release-it/conventional-changelog,8
 @relmify/jest-serializer-strip-ansi,1
 @remcohaszing/eslint,1
 @remix-run/component,2
@@ -2173,7 +2179,7 @@ package,count
 @rollup/plugin-alias,16
 @rollup/plugin-babel,36
 @rollup/plugin-buble,5
-@rollup/plugin-commonjs,76
+@rollup/plugin-commonjs,75
 @rollup/plugin-dynamic-import-vars,3
 @rollup/plugin-eslint,2
 @rollup/plugin-graphql,1
@@ -2181,11 +2187,11 @@ package,count
 @rollup/plugin-inject,4
 @rollup/plugin-json,37
 @rollup/plugin-multi-entry,1
-@rollup/plugin-node-resolve,90
+@rollup/plugin-node-resolve,91
 @rollup/plugin-replace,34
 @rollup/plugin-strip,1
 @rollup/plugin-sucrase,1
-@rollup/plugin-terser,42
+@rollup/plugin-terser,44
 @rollup/plugin-typescript,26
 @rollup/plugin-url,1
 @rollup/plugin-virtual,5
@@ -2231,29 +2237,30 @@ package,count
 @scalar/api-reference,1
 @scalar/astro,1
 @scalar/asyncapi-to-markdown,1
-@scalar/blocks,1
+@scalar/blocks,2
 @scalar/client-side-rendering,2
 @scalar/code-highlight,1
-@scalar/components,1
+@scalar/components,2
 @scalar/core,1
 @scalar/galaxy,1
-@scalar/helpers,2
-@scalar/icons,1
+@scalar/helpers,3
+@scalar/icons,2
 @scalar/json-magic,1
-@scalar/localization,1
-@scalar/oas-utils,1
+@scalar/localization,2
+@scalar/oas-utils,2
 @scalar/openapi-parser,2
 @scalar/openapi-to-markdown,1
-@scalar/openapi-types,3
+@scalar/openapi-types,4
 @scalar/schemas,1
-@scalar/sidebar,1
-@scalar/snippetz,1
-@scalar/themes,1
-@scalar/types,1
-@scalar/use-hooks,1
-@scalar/use-toasts,1
-@scalar/validation,1
-@scalar/workspace-store,1
+@scalar/sidebar,2
+@scalar/snippetz,2
+@scalar/themes,2
+@scalar/types,2
+@scalar/use-codemirror,1
+@scalar/use-hooks,2
+@scalar/use-toasts,2
+@scalar/validation,2
+@scalar/workspace-store,2
 @scarf/scarf,1
 @schemastore/package,1
 @schematics/angular,1
@@ -2335,7 +2342,7 @@ package,count
 @size-limit/file,8
 @size-limit/preset-app,1
 @size-limit/preset-big-lib,3
-@size-limit/preset-small-lib,18
+@size-limit/preset-small-lib,20
 @size-limit/webpack,1
 @skypack/package-check,1
 @slack/bolt,1
@@ -2355,7 +2362,7 @@ package,count
 @stackblitz/sdk,9
 @standard-community/standard-json,1
 @standard-community/standard-openapi,1
-@standard-schema/spec,13
+@standard-schema/spec,12
 @standard-schema/utils,2
 @stencil/angular-output-target,1
 @stencil/core,2
@@ -2474,13 +2481,13 @@ package,count
 @t3-oss/env-nextjs,1
 @tabler/icons-react,1
 @tailwindcss/aspect-ratio,1
-@tailwindcss/cli,3
+@tailwindcss/cli,4
 @tailwindcss/forms,1
 @tailwindcss/oxide,1
 @tailwindcss/postcss,3
 @tailwindcss/typography,4
 @tailwindcss/ui,1
-@tailwindcss/vite,6
+@tailwindcss/vite,7
 @tailwindplus/elements,1
 @tanem/svg-injector,1
 @tanstack/charts,1
@@ -2540,8 +2547,8 @@ package,count
 @test-runner/oneline-view,1
 @test-runner/tom,1
 @testing-library/cypress,1
-@testing-library/dom,32
-@testing-library/jest-dom,51
+@testing-library/dom,31
+@testing-library/jest-dom,50
 @testing-library/jest-native,1
 @testing-library/preact,1
 @testing-library/react,70
@@ -2560,7 +2567,6 @@ package,count
 @theuiteam/lib-builder,3
 @tinyhttp/accepts,2
 @tinyhttp/app,4
-@tinyhttp/content-disposition,1
 @tinyhttp/content-type,2
 @tinyhttp/cookie,2
 @tinyhttp/cookie-parser,1
@@ -2780,11 +2786,10 @@ package,count
 @types/aws-lambda,4
 @types/aws4,1
 @types/babel__code-frame,5
-@types/babel__core,13
+@types/babel__core,12
 @types/babel__generator,3
 @types/babel__helper-module-imports,2
 @types/babel__helper-plugin-utils,1
-@types/babel__preset-env,1
 @types/babel__template,3
 @types/babel__traverse,4
 @types/babel-code-frame,1
@@ -2817,7 +2822,7 @@ package,count
 @types/chalk,3
 @types/chardet,1
 @types/cheerio,2
-@types/chokidar,2
+@types/chokidar,1
 @types/chroma-js,1
 @types/chrome,1
 @types/ci-info,1
@@ -2848,7 +2853,7 @@ package,count
 @types/core-js,2
 @types/cors,6
 @types/cpx,1
-@types/cross-spawn,12
+@types/cross-spawn,11
 @types/crypto-js,2
 @types/css,1
 @types/css-tree,5
@@ -2999,7 +3004,7 @@ package,count
 @types/istanbul-reports,1
 @types/jasmine,10
 @types/jasminewd2,1
-@types/jest,151
+@types/jest,150
 @types/jest-axe,6
 @types/jest-environment-puppeteer,2
 @types/jest-image-snapshot,4
@@ -3008,14 +3013,14 @@ package,count
 @types/jquery,6
 @types/js-beautify,1
 @types/js-cookie,1
-@types/js-yaml,17
+@types/js-yaml,18
 @types/jsbarcode,1
 @types/jsdom,15
 @types/jsesc,1
 @types/json-bigint,1
 @types/json-diff,1
 @types/json-pointer,3
-@types/json-schema,19
+@types/json-schema,20
 @types/json-schema-merge-allof,1
 @types/json-stable-stringify,1
 @types/json-stringify-safe,2
@@ -3078,11 +3083,11 @@ package,count
 @types/mime-db,4
 @types/mime-types,9
 @types/mini-css-extract-plugin,1
-@types/minimatch,12
+@types/minimatch,11
 @types/minimist,12
 @types/mkdirp,3
 @types/mocha,90
-@types/mock-fs,2
+@types/mock-fs,1
 @types/mock-require,1
 @types/module-alias,1
 @types/moment-locales-webpack-plugin,1
@@ -3098,7 +3103,7 @@ package,count
 @types/ncp,3
 @types/negotiator,1
 @types/nock,3
-@types/node,636
+@types/node,639
 @types/node-fetch,8
 @types/node-forge,3
 @types/node-schedule,1
@@ -3212,7 +3217,7 @@ package,count
 @types/reserved-words,1
 @types/resolve,9
 @types/responselike,1
-@types/rimraf,8
+@types/rimraf,7
 @types/rollup,1
 @types/rtl-detect,1
 @types/sade,1
@@ -3496,7 +3501,6 @@ package,count
 @vercel-internals/cli-core,1
 @vercel/analytics,2
 @vercel/cli-config,1
-@vercel/cli-support,1
 @vercel/detect-agent,1
 @vercel/edge-config,1
 @vercel/functions,1
@@ -3511,14 +3515,14 @@ package,count
 @vitejs/plugin-legacy,1
 @vitejs/plugin-react,25
 @vitejs/plugin-react-swc,4
-@vitejs/plugin-vue,10
+@vitejs/plugin-vue,11
 @vitejs/plugin-vue-jsx,3
 @vitest/browser,10
 @vitest/browser-playwright,18
 @vitest/browser-preview,1
 @vitest/coverage-c8,1
 @vitest/coverage-istanbul,10
-@vitest/coverage-v8,95
+@vitest/coverage-v8,97
 @vitest/eslint-plugin,8
 @vitest/expect,2
 @vitest/istanbul-lib-coverage,1
@@ -3558,7 +3562,7 @@ package,count
 @vue/runtime-dom,1
 @vue/server-renderer,4
 @vue/shared,4
-@vue/test-utils,12
+@vue/test-utils,13
 @vue/vue3-jest,4
 @vuepress/core,1
 @vuepress/markdown,2
@@ -3572,8 +3576,8 @@ package,count
 @vuepress/shared-utils,3
 @vuepress/theme-default,1
 @vuepress/types,8
-@vueuse/core,8
-@vueuse/integrations,2
+@vueuse/core,9
+@vueuse/integrations,3
 @vueuse/shared,1
 @vxna/mini-html-webpack-template,1
 @walletconnect/crypto,1
@@ -3650,6 +3654,7 @@ package,count
 @yandex-cloud/nodejs-sdk,1
 @yandex-cloud/prettier-config,1
 @yandex-cloud/tsconfig,1
+@yarnpkg/cli-dist,1
 @yarnpkg/core,1
 @yarnpkg/fslib,3
 @yarnpkg/libzip,1
@@ -3740,7 +3745,7 @@ alex,2
 algoliasearch,2
 ali-oss,3
 aliasify,1
-all-contributors-cli,5
+all-contributors-cli,4
 allof-merge,2
 alpha-sort,1
 alpinejs,1
@@ -3926,9 +3931,9 @@ atom-language-nginx,2
 atomic-sleep,1
 atomically,1
 attr-accept,1
-aud,11
+aud,10
 auto-bind,1
-auto-changelog,29
+auto-changelog,30
 autocannon,3
 autocannon-compare,1
 autocomplete.js,1
@@ -3937,7 +3942,7 @@ autolinker,1
 automd,2
 autoprefixer,44
 autoprefixer-loader,1
-ava,117
+ava,115
 available-typed-arrays,1
 avsc,1
 avvio,1
@@ -3950,7 +3955,7 @@ aws-sign2,1
 aws-ssl-profiles,1
 aws-xray-sdk-core,1
 aws4,4
-axe-core,6
+axe-core,7
 axios,39
 axios-mock-adapter,1
 axios-ntlm,1
@@ -3962,7 +3967,7 @@ babel-browser-transform,1
 babel-check-duplicated-nodes,1
 babel-cli,41
 babel-code-frame,3
-babel-core,44
+babel-core,43
 babel-dead-code-elimination,1
 babel-eslint,72
 babel-generator,4
@@ -4007,14 +4012,14 @@ babel-plugin-inline-svg,1
 babel-plugin-istanbul,24
 babel-plugin-jsx-pragmatic,1
 babel-plugin-lodash,4
-babel-plugin-macros,7
+babel-plugin-macros,6
 babel-plugin-minify-dead-code-elimination,2
 babel-plugin-module-resolver,8
 babel-plugin-named-asset-import,2
 babel-plugin-no-side-effect-class-properties,1
 babel-plugin-optimize-starts-with,1
 babel-plugin-parameter-decorator,1
-babel-plugin-polyfill-corejs3,3
+babel-plugin-polyfill-corejs3,2
 babel-plugin-polyfill-es-shims,1
 babel-plugin-polyfill-regenerator,2
 babel-plugin-preval,1
@@ -4032,7 +4037,7 @@ babel-plugin-syntax-hermes-parser,1
 babel-plugin-syntax-jsx,4
 babel-plugin-syntax-object-rest-spread,2
 babel-plugin-syntax-trailing-function-commas,3
-babel-plugin-tester,4
+babel-plugin-tester,3
 babel-plugin-transform-async-generator-functions,1
 babel-plugin-transform-async-to-generator,4
 babel-plugin-transform-async-to-promises,1
@@ -4139,7 +4144,7 @@ babel-template,6
 babel-traverse,4
 babel-types,7
 babel6-plugin-strip-class-callcheck,2
-babelify,11
+babelify,10
 babelrc-rollup,1
 babylon,9
 backbone,4
@@ -4180,7 +4185,7 @@ bcryptjs,2
 bdd-lazy-var,1
 bdd-with-opts,1
 beasties,1
-beautify-benchmark,7
+beautify-benchmark,5
 bee-affix,1
 bee-alert,1
 bee-anchor,1
@@ -4255,7 +4260,7 @@ ben,1
 bench,1
 bench-node,1
 benchloop,2
-benchmark,54
+benchmark,52
 benchmarked,3
 benchmarkify,1
 bencho,1
@@ -4325,7 +4330,7 @@ body,1
 body-parser,42
 body-scroll-lock,1
 bole,1
-bonjour-service,1
+bonjour-service,2
 bookshelf-jsdoc-theme,1
 boolbase,3
 boom,4
@@ -4473,7 +4478,7 @@ byte-counter,1
 byte-size,1
 bytes,14
 c12,3
-c8,134
+c8,133
 cac,13
 cacache,6
 cache-chunk-store,1
@@ -4809,7 +4814,7 @@ constantinople,1
 constants-browserify,2
 construct-style-sheets-polyfill,1
 constructs,3
-content-disposition,7
+content-disposition,8
 content-tag,1
 content-type,7
 contributor,1
@@ -4855,7 +4860,7 @@ cordova-create,1
 cordova-lib,1
 core-js,41
 core-js-bundle,1
-core-js-compat,3
+core-js-compat,2
 core-js-pure,2
 core-monitor,1
 core-object,2
@@ -4947,7 +4952,7 @@ css-what,3
 css.escape,4
 csscomb,1
 cssdb,1
-cssesc,2
+cssesc,1
 cssfilter,2
 cssfontparser,1
 csslint,2
@@ -5097,7 +5102,7 @@ deepsignal,1
 default-browser,1
 defaults,3
 deferred-leveldown,1
-define-data-property,2
+define-data-property,3
 define-lazy-prop,2
 define-properties,4
 defined,4
@@ -5528,10 +5533,10 @@ esdoc-ecmascript-proposal-plugin,1
 esdoc-importpath-plugin,1
 esdoc-inject-style-plugin,1
 esdoc-standard-plugin,1
-eslint,863
+eslint,861
 eslint-ava-rule-tester,1
 eslint-compat-utils,1
-eslint-config-airbnb,32
+eslint-config-airbnb,31
 eslint-config-airbnb-base,39
 eslint-config-airbnb-extended,1
 eslint-config-airbnb-typescript,10
@@ -5590,7 +5595,7 @@ eslint-config-pa11y,1
 eslint-config-phun-ky,1
 eslint-config-populist,1
 eslint-config-preact,1
-eslint-config-prettier,245
+eslint-config-prettier,244
 eslint-config-problems,2
 eslint-config-raine,1
 eslint-config-react-app,6
@@ -5601,7 +5606,7 @@ eslint-config-sanity,1
 eslint-config-semistandard,4
 eslint-config-shellscape,1
 eslint-config-shouldjs,1
-eslint-config-standard,79
+eslint-config-standard,77
 eslint-config-standard-jsx,2
 eslint-config-standard-react,1
 eslint-config-standard-with-typescript,3
@@ -5667,7 +5672,7 @@ eslint-plugin-ft-flow,1
 eslint-plugin-hammerhead,1
 eslint-plugin-hapi,1
 eslint-plugin-html,14
-eslint-plugin-import,233
+eslint-plugin-import,230
 eslint-plugin-import-lite,1
 eslint-plugin-import-x,12
 eslint-plugin-jasmine,2
@@ -5679,12 +5684,12 @@ eslint-plugin-json,4
 eslint-plugin-json-es,1
 eslint-plugin-json-schema-validator,3
 eslint-plugin-jsonc,7
-eslint-plugin-jsx-a11y,48
+eslint-plugin-jsx-a11y,47
 eslint-plugin-kuzzle,1
 eslint-plugin-lit,1
 eslint-plugin-local-rules,2
 eslint-plugin-lodash,2
-eslint-plugin-markdown,42
+eslint-plugin-markdown,40
 eslint-plugin-markdown-preferences,1
 eslint-plugin-markdownlint,1
 eslint-plugin-mdx,1
@@ -5692,7 +5697,7 @@ eslint-plugin-metafizzy,1
 eslint-plugin-mmkal,1
 eslint-plugin-mocha,28
 eslint-plugin-mocha-no-only,3
-eslint-plugin-n,48
+eslint-plugin-n,49
 eslint-plugin-no-async-without-await,1
 eslint-plugin-no-explicit-type-exports,1
 eslint-plugin-no-floating-promise,1
@@ -5700,7 +5705,7 @@ eslint-plugin-no-only-tests,4
 eslint-plugin-no-secrets,1
 eslint-plugin-no-unsanitized,1
 eslint-plugin-no-use-extend-native,1
-eslint-plugin-node,81
+eslint-plugin-node,78
 eslint-plugin-node-dependencies,4
 eslint-plugin-pere,1
 eslint-plugin-perfectionist,6
@@ -5708,10 +5713,10 @@ eslint-plugin-playwright,2
 eslint-plugin-prefer-arrow,1
 eslint-plugin-prettier,159
 eslint-plugin-prettier-vue,2
-eslint-plugin-promise,91
+eslint-plugin-promise,89
 eslint-plugin-putout,1
 eslint-plugin-qunit,3
-eslint-plugin-react,87
+eslint-plugin-react,86
 eslint-plugin-react-compiler,1
 eslint-plugin-react-hooks,40
 eslint-plugin-react-native,1
@@ -5727,7 +5732,7 @@ eslint-plugin-scanjs-rules,1
 eslint-plugin-security,14
 eslint-plugin-simple-import-sort,12
 eslint-plugin-sonarjs,4
-eslint-plugin-standard,57
+eslint-plugin-standard,55
 eslint-plugin-storybook,4
 eslint-plugin-svelte,3
 eslint-plugin-tailwindcss,1
@@ -5880,7 +5885,7 @@ facing-cook,41
 factor-bundle,1
 fair-tower-web3-store,41
 fake,2
-fake-indexeddb,1
+fake-indexeddb,2
 faked-promise,1
 faker,3
 fakerator,1
@@ -5889,7 +5894,7 @@ fancy-log,31
 fancy-test,3
 far,1
 fast-archy,1
-fast-check,14
+fast-check,15
 fast-copy,1
 fast-deep-equal,8
 fast-equals,1
@@ -5949,7 +5954,7 @@ figures,12
 file,1
 file-bytes-formatter,1
 file-entry-cache,1
-file-loader,29
+file-loader,28
 file-save,1
 file-saver,1
 file-selector,1
@@ -6040,7 +6045,7 @@ flush-write-stream,1
 flux-standard-action,2
 fly-import,1
 fn.name,1
-focus-trap,1
+focus-trap,2
 follow-redirects,5
 font-awesome,1
 font-finder,1
@@ -6109,7 +6114,7 @@ functional-red-black-tree,1
 functions-have-names,5
 funsert,1
 fur-race-web3-pale,11
-fuse.js,5
+fuse.js,6
 fuzzy,2
 fuzzysearch,1
 fuzzysort,2
@@ -6202,13 +6207,12 @@ github-markdown-css,1
 github-release-cli,1
 github-release-from-cc-changelog,3
 github-release-from-changelog,2
-github-slugger,21
+github-slugger,23
 github-url-from-git,1
 github-url-to-object,2
 giturl,1
 gl-matrix,1
-glob,151
-glob-bin,1
+glob,152
 glob-fs,1
 glob-parent,6
 glob-promise,2
@@ -6223,7 +6227,7 @@ global-directory,1
 global-dirs,1
 global-jsdom,3
 global-modules,3
-globals,113
+globals,115
 globals-docs,1
 globalthis,2
 globby,33
@@ -6244,7 +6248,7 @@ google-closure-compiler,2
 google-closure-compiler-js,2
 google-protobuf,1
 googleapis-common,1
-gopd,2
+gopd,3
 got,16
 gotrue-js,2
 government-letter-web3-till,11
@@ -6714,7 +6718,6 @@ ignorepatterns,1
 ilib,2
 image-dimensions,3
 image-size,3
-image-webpack-loader,1
 imageinfo,2
 imagemin,3
 imagemin-gifsicle,2
@@ -6727,7 +6730,7 @@ imagesloaded,1
 immediate-chunk-store,1
 immer,8
 immutability-helper,2
-immutable,11
+immutable,10
 import-cwd,1
 import-fresh,3
 import-from,1
@@ -6805,7 +6808,7 @@ ip,1
 ipaddr.js,4
 irc-colors,1
 irregular-plurals,1
-is,3
+is,2
 is-absolute-url,1
 is-alphanumerical,1
 is-arguments,2
@@ -6892,7 +6895,7 @@ is-windows,2
 is-wsl,10
 is-zip,1
 is64bit,1
-isarray,7
+isarray,8
 isbinaryfile,2
 isemail,1
 iserror,1
@@ -6909,7 +6912,7 @@ isparta-loader,2
 isstream,2
 issue-parser,1
 issue-regex,1
-istanbul,82
+istanbul,80
 istanbul-badges-readme,1
 istanbul-coveralls,4
 istanbul-harmony,1
@@ -7012,7 +7015,7 @@ jest-worker,6
 jimp,2
 jison,2
 jit-grunt,2
-jiti,27
+jiti,28
 jitter,1
 jju,2
 jmespath,2
@@ -7032,7 +7035,7 @@ jquery,18
 jquery-bridget,1
 jquery-hammerjs,1
 jquery-test-runner,1
-js-base64,11
+js-base64,12
 js-beautify,9
 js-calendar,1
 js-cleanup,1
@@ -7047,7 +7050,7 @@ js-reporters,2
 js-sha256,1
 js-string-escape,2
 js-tokens,4
-js-yaml,73
+js-yaml,74
 js-yaml-js-types,2
 js2xmlparser,1
 jsbarcode,1
@@ -7066,7 +7069,7 @@ jsdoc-parse,1
 jsdoc-region-tag,1
 jsdoc-to-markdown,9
 jsdoc-type-pratt-parser,3
-jsdom,95
+jsdom,96
 jsdom-global,3
 jsdom-screenshot,1
 jsep,1
@@ -7123,7 +7126,7 @@ json2mq,1
 json3,1
 json5,28
 jsonc-eslint-parser,5
-jsonc-parser,17
+jsonc-parser,18
 jsonc-simple-parser,1
 jsondiffpatch,1
 jsonfile,3
@@ -7247,7 +7250,7 @@ keymirror,1
 keypress,1
 keytar,1
 keyux,1
-keyv,3
+keyv,4
 keyv-anyredis,1
 keyv-file,1
 kill-port,1
@@ -7580,7 +7583,7 @@ mark-twain,1
 mark.js,3
 markdown,1
 markdown-extensions,1
-markdown-it,37
+markdown-it,38
 markdown-it-abbr,5
 markdown-it-anchor,9
 markdown-it-attrs,7
@@ -7615,7 +7618,7 @@ markdown-spellcheck,1
 markdown-table,9
 markdown-to-jsx,3
 markdown-to-txt,1
-markdown-toc,8
+markdown-toc,7
 markdownlint,6
 markdownlint-cli,14
 markdownlint-cli2,5
@@ -7629,7 +7632,7 @@ marked-terminal,5
 martinez-polygon-clipping,1
 match-media-mock,1
 match-stream,1
-matcha,6
+matcha,5
 matcher,1
 matcher-collection,2
 matchmediaquery,1
@@ -7809,7 +7812,7 @@ mnemonic-id,1
 mobx,4
 mobx-react,3
 mobx-react-lite,1
-mocha,608
+mocha,603
 mocha-chai-jest-snapshot,1
 mocha-each,1
 mocha-eslint,2
@@ -7835,7 +7838,7 @@ mochawesome-report-generator,1
 mochify,2
 mock,1
 mock-env,1
-mock-fs,14
+mock-fs,13
 mock-gulp-dest,1
 mock-property,5
 mock-require,7
@@ -7957,7 +7960,7 @@ nano-logger,1
 nano-spawn,4
 nano-staged,3
 nanocolors,3
-nanoid,13
+nanoid,14
 nanoresource,1
 nanoresource-collection,1
 nanospinner,1
@@ -7990,7 +7993,7 @@ needle,2
 needs-supper-anything,11
 negotiator,4
 neo-async,2
-neostandard,18
+neostandard,19
 neotraverse,2
 netlify-plugin-cache,3
 network-address,1
@@ -8015,7 +8018,7 @@ nise,1
 nitro-core,1
 nlm,1
 nocache,1
-nock,39
+nock,38
 node-7z,1
 node-abi,1
 node-abort-controller,1
@@ -8026,7 +8029,7 @@ node-cron,1
 node-downloader-helper,1
 node-emoji,4
 node-expat,1
-node-fetch,34
+node-fetch,35
 node-fetch-native,1
 node-forge,7
 node-gyp,17
@@ -8084,7 +8087,7 @@ nope-validator,1
 nopt,18
 normalize-css-color,1
 normalize-newline,1
-normalize-package-data,3
+normalize-package-data,4
 normalize-path,8
 normalize-wheel,1
 normalize.css,5
@@ -8212,7 +8215,7 @@ optimize-css-assets-webpack-plugin,4
 optionator,2
 optioner,1
 opts,2
-ora,24
+ora,23
 oracledb,2
 ordu,1
 orm,1
@@ -8237,10 +8240,10 @@ oxc-minify,2
 oxc-parser,4
 oxc-resolver,2
 oxc-transform-react,2
-oxfmt,25
-oxlint,33
+oxfmt,26
+oxlint,35
 oxlint-plugin-legibility,1
-oxlint-tsgolint,8
+oxlint-tsgolint,10
 p-all,2
 p-cancelable,1
 p-defer,2
@@ -8545,7 +8548,7 @@ postcss-url,3
 postcss-value-parser,10
 poster,1
 postgres,1
-posthog-js,2
+posthog-js,3
 posthog-node,3
 posthtml,3
 posthtml-match-helper,1
@@ -8580,7 +8583,7 @@ prepare-package,8
 prepend-file,1
 preprocess,1
 presentable-error,2
-prettier,550
+prettier,549
 prettier-bytes,1
 prettier-check,1
 prettier-config-hudochenkov,1
@@ -8610,7 +8613,7 @@ pretty-bytes-cli,1
 pretty-error,1
 pretty-format,13
 pretty-hrtime,7
-pretty-ms,10
+pretty-ms,11
 pretty-quick,18
 pretty-remarkable,1
 prettydiff,1
@@ -8689,7 +8692,7 @@ ps-tree,1
 pseudorandombytes,1
 pstree.remy,1
 public-encrypt,1
-publint,37
+publint,38
 publish,1
 publish-browser-extension,1
 publish-please,2
@@ -8714,11 +8717,12 @@ puppeteer,41
 puppeteer-core,2
 pure-rand,2
 purgecss,1
+purgecss-from-html,1
 purify-edge,1
 pushstate-server,1
 putil-promisify,1
 putil-varhelpers,1
-putout,2
+putout,1
 pwa-install-handler,1
 q,15
 q-i,1
@@ -8726,7 +8730,7 @@ qejs,1
 qjobs,1
 qpass,1
 qr-image,1
-qrcode,2
+qrcode,3
 qrcode-terminal,6
 qrcode.react,3
 qrcode.vue,1
@@ -8745,7 +8749,7 @@ queue,2
 queue-microtask,2
 quibble,3
 quick-format-unescaped,1
-quick-lru,5
+quick-lru,4
 quick-temp,2
 quiet-grunt,1
 quill-delta,1
@@ -8761,6 +8765,7 @@ r3f-perf,1
 race.js,1
 ractive,1
 radix-ui,1
+radix-vue,1
 raf,11
 ramda,11
 randexp,1
@@ -8949,7 +8954,7 @@ react-svg-inline,1
 react-syntax-highlighter,1
 react-table,1
 react-tabs,1
-react-test-renderer,26
+react-test-renderer,25
 react-textarea-autosize,2
 react-toastify,1
 react-toolbox,1
@@ -8979,7 +8984,7 @@ read-package-up,5
 read-pkg,4
 read-pkg-up,4
 read-remove-file,1
-readable-stream,40
+readable-stream,39
 readdir-glob,1
 readdirp,3
 readfiletree,1
@@ -9048,7 +9053,7 @@ reindent-template-literals,1
 reka-ui,1
 relateurl,2
 release-assist,1
-release-it,18
+release-it,17
 release-plan,6
 release-please,2
 releasearoni,1
@@ -9198,6 +9203,7 @@ require-in-the-middle,2
 require-inject,2
 require-package-name,2
 require-relative,2
+require-stash,1
 requireg,1
 requirejs,19
 requires-port,2
@@ -9249,7 +9255,7 @@ rewrite-imports,1
 rfc-log-levels,1
 rfdc,3
 rhea-promise,1
-rimraf,335
+rimraf,334
 rip-out,1
 ripemd160,1
 riteway,1
@@ -9317,7 +9323,7 @@ rollup-plugin-string,1
 rollup-plugin-strip-banner,1
 rollup-plugin-styles,1
 rollup-plugin-swc3,1
-rollup-plugin-terser,27
+rollup-plugin-terser,25
 rollup-plugin-typescript,6
 rollup-plugin-typescript2,24
 rollup-plugin-uglify,9
@@ -9358,7 +9364,7 @@ runstorm,1
 rx,2
 rxjs,20
 sade,4
-safe-buffer,17
+safe-buffer,16
 safe-content-frame,1
 safe-json-stringify,1
 safe-publish-latest,41
@@ -9428,7 +9434,7 @@ sections,1
 secure-compare,1
 secure-json-parse,2
 secure-keys,1
-seedrandom,6
+seedrandom,5
 seenreq,1
 selderee,1
 seldom-fire-web3-running,11
@@ -9469,7 +9475,7 @@ seq,1
 sequelize-pool,1
 sequencify,1
 serialised-error,1
-serialize-error,3
+serialize-error,2
 serialize-javascript,8
 serialport,1
 serve,12
@@ -9485,7 +9491,7 @@ serwist,1
 ses,1
 session-file-store,1
 set-blocking,1
-set-cookie-parser,2
+set-cookie-parser,3
 set-function-length,1
 set-proto,1
 set-value,1
@@ -9561,7 +9567,7 @@ sinopia-htpasswd,1
 sirv,14
 sisteransi,5
 sitemap,6
-size-limit,30
+size-limit,32
 skills,1
 skin-tone,1
 skipper,1
@@ -9851,7 +9857,7 @@ superstatic,1
 superstruct,2
 supertap,1
 supertape,1
-supertest,60
+supertest,59
 supertest-fetch,2
 supper-term-including-snake,55
 support-vessels-web3-vessels,55
@@ -9921,7 +9927,7 @@ tail-iron-became5,11
 tailwind-animation-extension,1
 tailwind-merge,2
 tailwind-variants,1
-tailwindcss,21
+tailwindcss,22
 tailwindcss-themer,1
 takumi-js,1
 talisman,1
@@ -10167,7 +10173,7 @@ ts-loader,33
 ts-md5,1
 ts-mocha,1
 ts-morph,11
-ts-node,131
+ts-node,130
 ts-node-dev,1
 ts-pnp,1
 ts-standard,1
@@ -10178,7 +10184,7 @@ tsconfck,2
 tsconfig,4
 tsconfig-paths,10
 tsconfig-paths-webpack-plugin,3
-tsd,93
+tsd,91
 tsdoc-build-rig,3
 tsdown,61
 tsdown-preset-sxzz,1
@@ -10188,7 +10194,7 @@ tsgen,1
 tshy,15
 tshy-after,3
 tsify,3
-tslib,132
+tslib,131
 tslint,37
 tslint-config-common,1
 tslint-config-prettier,7
@@ -10210,7 +10216,7 @@ tsnapi,1
 tsparticles,1
 tsrs,1
 tstyche,5
-tsup,39
+tsup,38
 tsutils,3
 tsx,65
 tty-browserify,2
@@ -10252,18 +10258,17 @@ typedarray.prototype.slice,1
 typedoc,63
 typedoc-github-theme,1
 typedoc-plugin-dt-links,1
-typedoc-plugin-frontmatter,1
 typedoc-plugin-markdown,10
 typedoc-plugin-mdn-links,2
 typedoc-plugin-merge-modules,1
 typedoc-plugin-missing-exports,4
-typedoc-plugin-no-inherit,2
+typedoc-plugin-no-inherit,1
 typedoc-plugin-remark,1
 typedoc-plugin-rename-defaults,1
 typedoc-plugin-umami-analytics,1
 typedoc-vitepress-theme,1
 typeorm,1
-typescript,948
+typescript,951
 typescript-cached-transpile,2
 typescript-eslint,92
 typescript-eslint-language-service,1
@@ -10402,7 +10407,7 @@ URIjs,1
 url,12
 url-extras,1
 url-join,4
-url-loader,19
+url-loader,18
 url-parse,1
 url-search-params,1
 url-template,2
@@ -10418,7 +10423,7 @@ use-latest,1
 use-merge-value,1
 use-plugin,1
 use-resize-observer,1
-use-sync-external-store,7
+use-sync-external-store,6
 use-throttled-effect,1
 used-deps-analyzer,1
 usehooks-ts,1
@@ -10505,7 +10510,7 @@ vinyl-transform,1
 vis-network,1
 vision,1
 visualwidth,1
-vite,84
+vite,86
 vite-bundle-analyzer,2
 vite-plugin-arraybuffer,1
 vite-plugin-banner,2
@@ -10534,11 +10539,12 @@ vite-plugin-tdoc,1
 vite-plugin-typescript,2
 vite-plugin-typescript-transform,1
 vite-plus,5
+vite-svg-loader,1
 vite-tsconfig-paths,5
 vitefu,2
 vitepress,12
 vitepress-plugin-group-icons,1
-vitest,213
+vitest,218
 vitest-ansi-serializer,1
 vitest-axe,2
 vitest-browser-lit,1
@@ -10566,7 +10572,7 @@ vscode-languageserver-textdocument,2
 vscode-languageserver-types,2
 vscode-oniguruma,1
 vscode-uri,2
-vue,37
+vue,38
 vue-antd-md-loader,1
 vue-class-component,2
 vue-clipboard2,2
@@ -10721,7 +10727,7 @@ winser,1
 winston,11
 winston-compat,2
 winston-context,1
-winston-transport,5
+winston-transport,6
 wiredep,1
 wiredep-cli,1
 wireit,3
@@ -10753,7 +10759,7 @@ write,2
 write-file-atomic,6
 write-json-file,1
 write-package,1
-ws,44
+ws,45
 wsl-utils,2
 x-is-array,1
 x-is-string,1
@@ -10791,7 +10797,7 @@ yaeti,1
 yalc,1
 yallist,1
 yam,1
-yaml,33
+yaml,35
 yaml-config,1
 yaml-eslint-parser,2
 yaml-front-matter,1
@@ -10820,7 +10826,7 @@ yeoman-test,4
 yerror,1
 ylru,1
 yn,2
-yocto-spinner,1
+yocto-spinner,2
 yoctocolors,4
 yoctodelay,1
 yoga-layout,1
@@ -10837,7 +10843,7 @@ zeptomatch,2
 zeros,1
 zimmerframe,1
 zip-stream,1
-zod,38
+zod,39
 zod-compare,1
 zod-validation-error,2
 zone.js,3
