@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.1.2](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-git@3.1.1...@cspell/dict-git@3.1.2) (2026-11-29)
+
+
+### Updates and Bug Fixes
+
+* **git:** ignore git comment lines in all commit message files ([#6100](https://github.com/streetsidesoftware/cspell-dicts/issues/6100)) ([bc54a4a](https://github.com/streetsidesoftware/cspell-dicts/commit/bc54a4ab2780ff5c3deabf057d15b94a0fa81cb2))
+
 ## [3.1.1](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-git@3.1.0...@cspell/dict-git@3.1.1) (2026-09-17)
 
 
