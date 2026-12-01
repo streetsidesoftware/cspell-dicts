@@ -1,5 +1,12 @@
 # Change Log
 
+## [1.0.59](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-shared@1.0.58...@cspell/dict-en-shared@1.0.59) (2026-12-01)
+
+
+### Updates and Bug Fixes
+
+* en_shared add rostered ([#6108](https://github.com/streetsidesoftware/cspell-dicts/issues/6108)) ([73406d7](https://github.com/streetsidesoftware/cspell-dicts/commit/73406d737a2ad5cde94b2360e2f35ea25d44cbf5))
+
 ## [1.0.58](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-shared@1.0.57...@cspell/dict-en-shared@1.0.58) (2026-10-21)
 
 
