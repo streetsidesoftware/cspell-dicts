@@ -40,7 +40,7 @@
     "build": "cspell-tools-cli build",
     "prepare:dictionary": "pnpm run build",
     "prepublishOnly": "echo OK",
-    "test": "cspell -c ./cspell-ext.json samples"
+    "test": "cspell samples"
   },
   "dependencies": {},
   "devDependencies": {}
