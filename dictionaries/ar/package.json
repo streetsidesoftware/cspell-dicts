@@ -49,7 +49,7 @@
     "sync": "bash ./scripts/sync.sh && pnpm lint",
     "test": "pnpm run test-ar && pnpm run test-samples",
     "test-ar": "pipe-cmds \"hunspell-reader words -m 0 -n 1000 \\\"src/ayaspell/ar.dic\\\"\" \"cspell -c ./cspell-ext.json \\\"--locale=ar\\\" \\\"--languageId=*\\\" stdin\"",
-    "test-samples": "cspell -c ./cspell-ext.json --locale=ar,en \"samples/**\""
+    "test-samples": "cspell --locale=ar,en \"samples/**\""
   },
   "dependencies": {},
   "comment-devDependencies": {

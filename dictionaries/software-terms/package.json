@@ -47,7 +47,7 @@
     "prepublishOnly": "echo pre-publish",
     "test": "pnpm test-software-terms && pnpm test-networking-terms",
     "test-networking-terms": "cspell \"--locale=*\" \"--languageId=*\" --file-list src/source-files-networking.txt",
-    "test-software-terms": "cspell -c ./cspell-ext.json \"--locale=en\" \"--languageId=*\" --file-list src/source-files-software.txt"
+    "test-software-terms": "cspell \"--locale=en\" \"--languageId=*\" --file-list src/source-files-software.txt"
   },
   "devDependencies": {
     "@cspell/dict-en-common-misspellings": "workspace:^"
