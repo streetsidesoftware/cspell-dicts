@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.2.8](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-common-misspellings@2.2.7...@cspell/dict-en-common-misspellings@2.2.8) (2026-12-01)
+
+
+### Updates and Bug Fixes
+
+* Workflow Bot -- Build Dictionaries ([#6109](https://github.com/streetsidesoftware/cspell-dicts/issues/6109)) ([2ce4e01](https://github.com/streetsidesoftware/cspell-dicts/commit/2ce4e01972be36f7b8886fbc30a2742adb4f2f9a))
+
 ## [2.2.7](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-common-misspellings@2.2.6...@cspell/dict-en-common-misspellings@2.2.7) (2026-11-12)
 
 

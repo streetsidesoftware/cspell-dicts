@@ -1,5 +1,22 @@
 # Release Notes
 
+## [35.1.4](https://github.com/streetsidesoftware/cspell-dicts/compare/cspell-dicts@35.1.3...cspell-dicts@35.1.4) (2026-12-01)
+
+
+### Updates and Bug Fixes
+
+* en_shared add rostered ([#6108](https://github.com/streetsidesoftware/cspell-dicts/issues/6108)) ([73406d7](https://github.com/streetsidesoftware/cspell-dicts/commit/73406d737a2ad5cde94b2360e2f35ea25d44cbf5))
+* Workflow Bot -- Build Dictionaries ([#6109](https://github.com/streetsidesoftware/cspell-dicts/issues/6109)) ([2ce4e01](https://github.com/streetsidesoftware/cspell-dicts/commit/2ce4e01972be36f7b8886fbc30a2742adb4f2f9a))
+* Workflow Bot -- Build Dictionaries ([#6113](https://github.com/streetsidesoftware/cspell-dicts/issues/6113)) ([eaf7343](https://github.com/streetsidesoftware/cspell-dicts/commit/eaf73435a4c34ed0daa99470b499a153140a2d9c))
+* Workflow Bot -- Update Dictionaries ([#6103](https://github.com/streetsidesoftware/cspell-dicts/issues/6103)) ([f08b92b](https://github.com/streetsidesoftware/cspell-dicts/commit/f08b92b54b89ba2a8087ad7bdc601d63d5f77b47))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @cspell/dict-cspell-bundle bumped to 2.0.88
+
 ## [35.1.3](https://github.com/streetsidesoftware/cspell-dicts/compare/cspell-dicts@35.1.2...cspell-dicts@35.1.3) (2026-11-29)
 
 

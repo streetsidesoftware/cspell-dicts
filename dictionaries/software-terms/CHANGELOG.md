@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.4.12](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-software-terms@5.4.11...@cspell/dict-software-terms@5.4.12) (2026-12-01)
+
+
+### Updates and Bug Fixes
+
+* Workflow Bot -- Build Dictionaries ([#6109](https://github.com/streetsidesoftware/cspell-dicts/issues/6109)) ([2ce4e01](https://github.com/streetsidesoftware/cspell-dicts/commit/2ce4e01972be36f7b8886fbc30a2742adb4f2f9a))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @cspell/dict-en-common-misspellings bumped to 2.2.8
+
 ## [5.4.11](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-software-terms@5.4.10...@cspell/dict-software-terms@5.4.11) (2026-11-22)
 
 

@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.0.39](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-gb-ise@1.0.38...@cspell/dict-en-gb-ise@1.0.39) (2026-12-01)
+
+
+### Updates and Bug Fixes
+
+* Workflow Bot -- Build Dictionaries ([#6113](https://github.com/streetsidesoftware/cspell-dicts/issues/6113)) ([eaf7343](https://github.com/streetsidesoftware/cspell-dicts/commit/eaf73435a4c34ed0daa99470b499a153140a2d9c))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @cspell/dict-en-shared bumped to 1.0.59
+
 ## [1.0.38](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-gb-ise@1.0.37...@cspell/dict-en-gb-ise@1.0.38) (2026-10-21)
 
 
