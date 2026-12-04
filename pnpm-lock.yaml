@@ -207,7 +207,7 @@ importers:
         version: 26.6.11
       ava:
         specifier: ^8.5.0
-        version: 8.5.0(supports-color@9.4.0)
+        version: 8.6.0(supports-color@9.4.0)
       cpy-cli:
         specifier: ^7.0.0
         version: 7.0.0
@@ -261,7 +261,7 @@ importers:
     dependencies:
       ava:
         specifier: ^8.5.0
-        version: 8.5.0(supports-color@9.4.0)
+        version: 8.6.0(supports-color@9.4.0)
       cspell:
         specifier: ^10.6.0
         version: 10.6.0
@@ -1938,8 +1938,8 @@ packages:
   async-sema@3.1.1:
     resolution: {integrity: sha512-tLRNUXati5MFePdAk8dw7Qt7DpxPB60ofAgn8WRhW6a2rcimZnYBP9oxHiv0OHy+Wz7kPMG+t4LGdt31+4EmGg==}
 
-  ava@8.5.0:
-    resolution: {integrity: sha512-b3QZLx0R6vziwOZFhXySwu8rt/6UKmhCkjV1m7GlibzG2I1jXbHTZdbtvXUHbIDyPphMuC6AuHGZ6l5++QNklg==}
+  ava@8.6.0:
+    resolution: {integrity: sha512-+dL6qq7ptAtq2Oci0DwgBwMFzyTvEJgl+aLhEFIGUAE5PXU3iTCib5LQ2JBBb3iESCTnxdCbYZfoFICWG++mDA==}
     engines: {node: ^22.20 || ^24.12 || >=26}
     hasBin: true
     peerDependencies:
@@ -4813,7 +4813,7 @@ snapshots:
 
   async-sema@3.1.1: {}
 
-  ava@8.5.0(supports-color@9.4.0):
+  ava@8.6.0(supports-color@9.4.0):
     dependencies:
       '@vercel/nft': 1.11.16(supports-color@9.4.0)
       acorn: 8.19.0
