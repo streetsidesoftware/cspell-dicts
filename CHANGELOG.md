@@ -1,5 +1,24 @@
 # Release Notes
 
+## [35.1.5](https://github.com/streetsidesoftware/cspell-dicts/compare/cspell-dicts@35.1.4...cspell-dicts@35.1.5) (2026-12-05)
+
+
+### Updates and Bug Fixes
+
+* **ru_RU:** add common UI and frontend terminology ([#6126](https://github.com/streetsidesoftware/cspell-dicts/issues/6126)) ([7d42fa5](https://github.com/streetsidesoftware/cspell-dicts/commit/7d42fa52ccefa4cf2495331c8f797f8f9d83ff56))
+* **ru_RU:** add missing inflected forms for technical terms ([#6124](https://github.com/streetsidesoftware/cspell-dicts/issues/6124)) ([00b87d4](https://github.com/streetsidesoftware/cspell-dicts/commit/00b87d454e1e590e228acebea0f2328df495dc5f))
+* **ru_RU:** add missing Russian words and technical terms ([#6120](https://github.com/streetsidesoftware/cspell-dicts/issues/6120)) ([57fe4ab](https://github.com/streetsidesoftware/cspell-dicts/commit/57fe4ab7408e259df8b7719ae5cdf0e665d42b87))
+* **software-terms:** add denoland and denort ([#6121](https://github.com/streetsidesoftware/cspell-dicts/issues/6121)) ([d6c99c4](https://github.com/streetsidesoftware/cspell-dicts/commit/d6c99c4e2ed432d255a50f85d8b5cce5ed2343df))
+* Workflow Bot -- Build Dictionaries ([#6123](https://github.com/streetsidesoftware/cspell-dicts/issues/6123)) ([12d3cbb](https://github.com/streetsidesoftware/cspell-dicts/commit/12d3cbb9d81b4cfc79ff381ec28bce41475482c6))
+* Workflow Bot -- Build Dictionaries ([#6127](https://github.com/streetsidesoftware/cspell-dicts/issues/6127)) ([5f85586](https://github.com/streetsidesoftware/cspell-dicts/commit/5f85586f456200fb513df2578254dd2b2b0bad32))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @cspell/dict-cspell-bundle bumped to 2.0.89
+
 ## [35.1.4](https://github.com/streetsidesoftware/cspell-dicts/compare/cspell-dicts@35.1.3...cspell-dicts@35.1.4) (2026-12-01)
 
 

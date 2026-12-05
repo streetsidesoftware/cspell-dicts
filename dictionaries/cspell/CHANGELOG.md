@@ -1,5 +1,14 @@
 # Change Log
 
+## [2.0.89](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-cspell-bundle@2.0.88...@cspell/dict-cspell-bundle@2.0.89) (2026-12-05)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @cspell/dict-software-terms bumped to 5.4.13
+
 ## [2.0.88](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-cspell-bundle@2.0.87...@cspell/dict-cspell-bundle@2.0.88) (2026-12-01)
 
 

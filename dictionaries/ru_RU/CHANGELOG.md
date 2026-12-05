@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.3.5](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-ru_ru@2.3.4...@cspell/dict-ru_ru@2.3.5) (2026-12-05)
+
+
+### Updates and Bug Fixes
+
+* **ru_RU:** add common UI and frontend terminology ([#6126](https://github.com/streetsidesoftware/cspell-dicts/issues/6126)) ([7d42fa5](https://github.com/streetsidesoftware/cspell-dicts/commit/7d42fa52ccefa4cf2495331c8f797f8f9d83ff56))
+* **ru_RU:** add missing inflected forms for technical terms ([#6124](https://github.com/streetsidesoftware/cspell-dicts/issues/6124)) ([00b87d4](https://github.com/streetsidesoftware/cspell-dicts/commit/00b87d454e1e590e228acebea0f2328df495dc5f))
+* **ru_RU:** add missing Russian words and technical terms ([#6120](https://github.com/streetsidesoftware/cspell-dicts/issues/6120)) ([57fe4ab](https://github.com/streetsidesoftware/cspell-dicts/commit/57fe4ab7408e259df8b7719ae5cdf0e665d42b87))
+* Workflow Bot -- Build Dictionaries ([#6123](https://github.com/streetsidesoftware/cspell-dicts/issues/6123)) ([12d3cbb](https://github.com/streetsidesoftware/cspell-dicts/commit/12d3cbb9d81b4cfc79ff381ec28bce41475482c6))
+* Workflow Bot -- Build Dictionaries ([#6127](https://github.com/streetsidesoftware/cspell-dicts/issues/6127)) ([5f85586](https://github.com/streetsidesoftware/cspell-dicts/commit/5f85586f456200fb513df2578254dd2b2b0bad32))
+
 ## [2.3.4](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-ru_ru@2.3.3...@cspell/dict-ru_ru@2.3.4) (2026-10-13)
 
 
