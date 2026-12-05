@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.4.13](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-software-terms@5.4.12...@cspell/dict-software-terms@5.4.13) (2026-12-05)
+
+
+### Updates and Bug Fixes
+
+* **software-terms:** add denoland and denort ([#6121](https://github.com/streetsidesoftware/cspell-dicts/issues/6121)) ([d6c99c4](https://github.com/streetsidesoftware/cspell-dicts/commit/d6c99c4e2ed432d255a50f85d8b5cce5ed2343df))
+
 ## [5.4.12](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-software-terms@5.4.11...@cspell/dict-software-terms@5.4.12) (2026-12-01)
 
 
