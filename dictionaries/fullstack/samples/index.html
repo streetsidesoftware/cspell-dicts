@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="robots" content="noindex, nosnippet" />
+        <meta name="msapplication-TileColor" content="#2b5797" />
+        <title>Sign up</title>
+        <link rel="preconnect" href="https://fonts.example.com" />
+        <link rel="modulepreload" href="/assets/signup-form.js" />
+        <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+        <link rel="stylesheet" href="/assets/fontawesome.css" />
+        <script nomodule src="/assets/polyfills.js"></script>
+    </head>
+    <body>
+        <nav class="sidenav offcanvas" aria-label="Main">
+            <a href="/">Home</a>
+            <a href="/pricing">Pricing</a>
+        </nav>
+        <header class="searchbar">
+            <input type="search" class="searchbox" placeholder="Search" />
+        </header>
+        <main>
+            <picture>
+                <source srcset="/images/hero.webp 1x, /images/hero@2x.webp 2x" type="image/webp" />
+                <img src="/images/hero.jpg" alt="" />
+            </picture>
+            <form id="signup" class="signup">
+                <section id="name">
+                    <label>First name <input name="fname" required /></label>
+                    <label>Last name <input name="lname" required /></label>
+                </section>
+                <section id="details">
+                    <label>Birthday <input type="date" class="datepicker" /></label>
+                    <label
+                        >Country
+                        <select name="country" class="dropdown">
+                            <option value="nl">Netherlands</option>
+                            <option value="us">United States</option>
+                        </select>
+                    </label>
+                    <label><input type="checkbox" name="nosave" /> Keep me signed in</label>
+                </section>
+                <div class="g-recaptcha" data-sitekey="6LcExample"></div>
+                <button type="submit">Sign up</button>
+            </form>
+            <iframe
+                src="https://video.example.com/embed/welcome"
+                title="Welcome"
+                frameborder="0"
+                allowfullscreen
+            ></iframe>
+        </main>
+        <footer>
+            <a href="mailto:support@example.com">Contact us</a>
+        </footer>
+        <script type="module" src="/assets/signup-form.js"></script>
+    </body>
+</html>

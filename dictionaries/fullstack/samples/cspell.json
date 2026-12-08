@@ -1,0 +1,18 @@
+{
+    "import": [
+        "../cspell-ext.json"
+    ],
+    "ignorePaths": [
+        "README.md",
+        "cspell.json",
+        "sample-sources.csv"
+    ],
+    "words": [],
+    "overrides": [
+        {
+            "filename": "sample-words-in-dictionary.txt",
+            "language": "*",
+            "languageId": "ada,c,cpp,csharp,css,h,hpp,html,java,javascript,javascriptreact,lua,mdx,php,python,razor,ruby,rust,scala,scss,swift,typescript,typescriptreact"
+        }
+    ]
+}
