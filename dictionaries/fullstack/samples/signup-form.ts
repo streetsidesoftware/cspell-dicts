@@ -8,7 +8,7 @@ export interface SignupRequest {
     email: string;
     birthday?: string;
     country: string;
-    /** Keep the user signed in on this device. */
+    /** Don't remember the user on this device. */
     nosave?: boolean;
 }
 
