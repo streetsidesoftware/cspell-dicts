@@ -188,17 +188,17 @@ importers:
         specifier: workspace:^
         version: link:packages/create-dictionary
       '@lerna-lite/cli':
-        specifier: ^5.9.0
-        version: 5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/run@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.11)
+        specifier: ^5.9.1
+        version: 5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/publish@5.9.1)(@lerna-lite/run@5.9.1)(@lerna-lite/version@5.9.1)(@types/node@26.6.11)
       '@lerna-lite/exec':
-        specifier: ^5.9.0
-        version: 5.9.0(@lerna-lite/publish@5.9.0)(@lerna-lite/run@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.11)
+        specifier: ^5.9.1
+        version: 5.9.1(@lerna-lite/publish@5.9.1)(@lerna-lite/run@5.9.1)(@lerna-lite/version@5.9.1)(@types/node@26.6.11)
       '@lerna-lite/publish':
-        specifier: ^5.9.0
-        version: 5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/run@5.9.0)(@types/node@26.6.11)(conventional-commits-filter@6.0.1)(supports-color@9.4.0)
+        specifier: ^5.9.1
+        version: 5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/run@5.9.1)(@types/node@26.6.11)(conventional-commits-filter@6.0.1)(supports-color@9.4.0)
       '@lerna-lite/run':
-        specifier: ^5.9.0
-        version: 5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.11)
+        specifier: ^5.9.1
+        version: 5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/publish@5.9.1)(@lerna-lite/version@5.9.1)(@types/node@26.6.11)
       '@tsconfig/node22':
         specifier: ^22.0.7
         version: 22.0.7
@@ -1484,8 +1484,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@lerna-lite/cli@5.9.0':
-    resolution: {integrity: sha512-g26+4Ey62AhmzcAre3NjiAUpwmsgtxjxNpTDMv6mPgvwulws2NsLJ1YwF01PTxBCuK2j+VIwxZUqZhk30MjZNw==}
+  '@lerna-lite/cli@5.9.1':
+    resolution: {integrity: sha512-qOf6L4PrjoZlk2/fQcZywXNkYuaCOIrUPxKUD3HVOeYxznLcDsiGN1WZ4s/9MUbEn2DZKVcnmx7IfG1UCz+QEw==}
     engines: {node: ^22.17.0 || >=24.0.0}
     hasBin: true
     peerDependencies:
@@ -1509,36 +1509,36 @@ packages:
       '@lerna-lite/watch':
         optional: true
 
-  '@lerna-lite/core@5.9.0':
-    resolution: {integrity: sha512-mCIN1w9mmLKEwKWnRyrUWonbKqytHQIfR3fSDwFVgvRIVwmHhpfWGT2s6DmGHbpXGbovaPJEDlAcjmRQk3LHWA==}
+  '@lerna-lite/core@5.9.1':
+    resolution: {integrity: sha512-rH32xsxQJr4c0/Y8PAnIzfXQs3e3n7su7e6awBwcbea1ZkJcT9lvuhuCMnTI8aGA4CTOUeRb/bg4TnSr5tt+Ug==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
-  '@lerna-lite/exec@5.9.0':
-    resolution: {integrity: sha512-5RFoFIbK467clyAC+hiyaVifv871+UAtHDNsxNgBV4uyRJi6V3+zT12s1utu5AUq6VO7Ih1IROmUQMMjvIeT/Q==}
+  '@lerna-lite/exec@5.9.1':
+    resolution: {integrity: sha512-IWHLXBEMrOdUA/ZLfOKOf6hsLVFLbn9k8SGqSUkotZwQkoZ4rYSwUFfcKOt6+1OjGxCITKLrHB9oEakIDXhBnw==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
-  '@lerna-lite/init@5.9.0':
-    resolution: {integrity: sha512-El7kfavEff8GuQtlhDMvzIXHajEACHq+oahBwxVZbpNuJ9MZ/exW2mNYO/d0M3o8oJS4PsigdpbuMHtfaoyHpQ==}
+  '@lerna-lite/init@5.9.1':
+    resolution: {integrity: sha512-X0uxAdFjPOgdOmw37qJZSeOspzw6fXwx0wHZClibbx2QDLefdjgpPi3O+hokKPS90/IaMqxBL8pJOAzEUA4bfA==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
   '@lerna-lite/npmlog@5.4.1':
     resolution: {integrity: sha512-APylzmp9eDWsM5ZLnTUwV6uwTshtWAbKIF4sA0/SgBsdbgfJUVoz5VTviBnyODCKRzpjcR1MAlRTcjUmKXSbKA==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
-  '@lerna-lite/profiler@5.9.0':
-    resolution: {integrity: sha512-yyoykDKUm+ZPMh9cTU3DpeCjRJkzvJF77kV2BPX8KlLZh5zixW1yoGRPKXSm3U8mjCyF170YnL9LDWsg0kp19g==}
+  '@lerna-lite/profiler@5.9.1':
+    resolution: {integrity: sha512-a7pRkD074EW5/iU+FvvZWsLaeYU2iDseFmmSrDVxVNVf4GFMtXFdAPiWyOJJkpfqxAmZlbNYUF0qTTVBt+FGvw==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
-  '@lerna-lite/publish@5.9.0':
-    resolution: {integrity: sha512-HXBlWlff9C3lMwe1DhLgoL+AzOTQS9DLUrQ6iid7bP61IHuDvgtf3SXv1AK7V0waZnHDAzHZeLfELySEVdkdQw==}
+  '@lerna-lite/publish@5.9.1':
+    resolution: {integrity: sha512-VnREOGDm7AZ6xbqeuKCCSUHL6qpQxZ63MZWPQGgiwKG9e3XxMeNpyT7gD2D08pJqPIYod03SbSaJ61WTSW3hFQ==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
-  '@lerna-lite/run@5.9.0':
-    resolution: {integrity: sha512-MPvSh9SFnIiJ4f9O8J2Wbsoog9AQszs6CPUKAw5v05pbz+mh8GApap1SQ7YJ7BUkCIVb7JcLVnqoB3DP+F4VXw==}
+  '@lerna-lite/run@5.9.1':
+    resolution: {integrity: sha512-sMvL9GCs3Wcrc/4bTuCxsCDdF1kx7soluaEj8x64DPYocY/0WoH+m585JlNVNUyPdHWCEt0NLehlrTX7gkQzyg==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
-  '@lerna-lite/version@5.9.0':
-    resolution: {integrity: sha512-6pMzjSbBcpQAoQ41RtIDasE5OG5ZGN5cN50wWEqssd+RVSA/rkS7x+97ACglnGIcjdNPI4hOdlDiyqzx9EkRxw==}
+  '@lerna-lite/version@5.9.1':
+    resolution: {integrity: sha512-d4UrWge/LbkWbBDxVnNmLKsYww1HP5f6l9M1b2qY6Hb8jF/vus3pgdSG45BIKIOimQqppSvro1ZYAm71a9MitA==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
   '@mapbox/node-pre-gyp@2.0.3':
@@ -1856,8 +1856,8 @@ packages:
     resolution: {integrity: sha512-XSZmOtMUbWCBIM+2BK134FyMFxmll1mW2mPLk/PSwYQYzGIPMgJAqL929U4qXVizLv7Xq5b7r41/o7Ombuwk0g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@vercel/nft@1.11.18':
-    resolution: {integrity: sha512-JsdMFaGZeRKH5yuX5UnrAUimE875BrzZyn/uzlpn+ovDE/eAUXxcXsIP3ZXu13dTxyQaY3gYq29DyoNjduXWzA==}
+  '@vercel/nft@1.11.20':
+    resolution: {integrity: sha512-3Mab+fzJNKt+a4qwEYLDHasoAmjien7FlOKAIoDA9ZgJkTKc126jb9GXDQqtnVsDBS/34ZSqLRw00f0Vspb/tw==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -2481,8 +2481,8 @@ packages:
     resolution: {integrity: sha512-HE0kxSgh0XZlVlg9Ry8ZGJBIc2Uhf58LkqcT9iAqGyGkpjZduJki5Gz1KsxulhXdzCAcdXCwhVVI4DlKNocWhA==}
     engines: {node: '>=22.18.0'}
 
-  flatted@3.5.1:
-    resolution: {integrity: sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg==}
+  flatted@3.6.1:
+    resolution: {integrity: sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==}
 
   format@0.2.2:
     resolution: {integrity: sha512-wzsgA6WOq+09wrU1tsJ09udeR/YZRaeArL9e1wPbFg3GG2yDnC2ldKpxs4xunpFF9DgqCqOIra3bc1HWrJ37Ww==}
@@ -2521,11 +2521,11 @@ packages:
   git-hooks-list@4.2.1:
     resolution: {integrity: sha512-WNvqJjOxxs/8ZP9+DWdwWJ7cDsd60NHf39XnD82pDVrKO5q7xfPqpkK6hwEAmBa/ZSEE4IOoR75EzbbIuwGlMw==}
 
-  git-up@8.1.1:
-    resolution: {integrity: sha512-FDenSF3fVqBYSaJoYy1KSc2wosx0gCvKP+c+PRBht7cAaiCeQlBtfBDX9vgnNOHmdePlSFITVcn4pFfcgNvx3g==}
+  git-up@8.1.2:
+    resolution: {integrity: sha512-yx6ljzC+A6T+thY2Q7JEMCj+gAn3e8do1qlF4dbufLdUzCsjb/18rVLQ4dxD2Mjus+nnOX3/TAMOqfafo8rwYg==}
 
-  git-url-parse@16.1.0:
-    resolution: {integrity: sha512-cPLz4HuK86wClEW7iDdeAKcCVlWXmrLpb2L+G9goW0Z1dtpNS6BXXSOckUTlJT/LDQViE1QZKstNORzHsLnobw==}
+  git-url-parse@16.1.1:
+    resolution: {integrity: sha512-LsklVS3TuMUSNSIpD71rU2tSNo7fOf9SDp6QJzUoN8R3KZZH/nVFn7q5kZIY7g0URpFIy4WcxluCc2Y0x2k38A==}
 
   glob-parent@5.1.2:
     resolution: {integrity: sha512-AOIgSQCepiJYwP3ARnGx+5VnTu2HBYdzbGP45eLw1vr3zB3vZLeyed1sC9hnbcOc9/SrMyM5RPQrkGz4aS9Zow==}
@@ -2724,8 +2724,8 @@ packages:
     resolution: {integrity: sha512-4SrR7AdnY11LHfDKTZY1u6Ga3RuxZdl3YKWWShO5iyuG5h8QS4GD2tOb04peBJ5I7pXbR+CGBNEhTcwK+FzN3g==}
     engines: {node: '>=20'}
 
-  is-ssh@1.4.1:
-    resolution: {integrity: sha512-JNeu1wQsHjyHgn9NcWTaXq6zWSR6hqE0++zhfZlkFBbScNkyvxCdeV8sRkSBaeLKxmbpR21brail63ACNxJ0Tg==}
+  is-ssh@1.4.2:
+    resolution: {integrity: sha512-ofGjRIBPblf8+Zbzx7eVPsoDjZ8MiouoGDEXDQW08xeoK0HMQMWhaiwBV8zPuj+3E1czJs8/Y5+KFBWsVFSHQg==}
 
   is-stream@1.1.0:
     resolution: {integrity: sha512-uQPm8kcs47jx38atAcWTVxyltQYoPT68y9aWYdV6yWXSyW8mzSat0TL6CiWdZeCdF3KrAvpVtnHbTv4RN+rqdQ==}
@@ -2878,8 +2878,8 @@ packages:
   mdast-util-phrasing@4.1.0:
     resolution: {integrity: sha512-TqICwyvJJpBwvGAMZjj4J2n0X8QWp21b9l0o7eXyVJ25YNWYbJDVIyD1bZXE6WtV6RmKJVYmQAKWa0zWOABz2w==}
 
-  mdast-util-to-markdown@2.2.5:
-    resolution: {integrity: sha512-mxOMQQ8NgisvTarkSUqZwi6GmzNo490V932DpEK/0+OETIeVJBzq4QuMt45fqqcsF5EYMlJENjSSAZxh89VJsg==}
+  mdast-util-to-markdown@2.2.6:
+    resolution: {integrity: sha512-GDbyC4afP2aT/HEji0xCZw2EC3rx38tYMXPPM9nMPEVd9VF1876GjqxxIgne6IwrmywDRbMv4p1+uBNrmmAROA==}
 
   mdast-util-to-string@4.0.0:
     resolution: {integrity: sha512-0H44vDimn51F0YwvxSJSm0eCDOJTRlmN0R1yBh4HLj9wiV1Dn0QoXGbvFAWj2hSItVTlCmBF1hqKlIyUBVFLPg==}
@@ -3195,8 +3195,8 @@ packages:
     resolution: {integrity: sha512-ZHEmNKMq1wyJXNwLxyHnluPfRAFSIliBvbK/UiOceROt4Xh9Pz0fq49NytIaeaCUf5VR86hwQ/34FCcNU5/LKQ==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
-  parse-path@7.1.0:
-    resolution: {integrity: sha512-EuCycjZtfPcjWk7KTksnJ5xPMvWGA/6i4zrLYhRG0hGvC3GPU/jGUj3Cy+ZR0v30duV3e23R95T1lE2+lsndSw==}
+  parse-path@7.1.1:
+    resolution: {integrity: sha512-5n1iwx62yxX0M7hIKXl8JeRp6vrJTvjjASW2rTiebkl8F2RL9/S8hcGuwNo8IoC4AHZbeSCzNiiOZrqIWvGWtA==}
 
   parse-url@9.2.0:
     resolution: {integrity: sha512-bCgsFI+GeGWPAvAiUv63ZorMeif3/U0zaXABGJbOWt5OH2KCaPHF6S+0ok4aqM9RuIPGyZdx9tR9l13PsW4AYQ==}
@@ -3283,8 +3283,8 @@ packages:
   promise-call-limit@3.0.2:
     resolution: {integrity: sha512-mRPQO2T1QQVw11E7+UdCJu7S61eJVWknzml9sC1heAdj1jxl0fWMBypIt9ZOcLFf8FkG995ZD7RnVk7HH72fZw==}
 
-  protocols@2.0.2:
-    resolution: {integrity: sha512-hHVTzba3wboROl0/aWRRG9dMytgH6ow//STBZh43l/wQgmMhYhOFi0EHWAPtoCz9IAUymsyP0TSBHkhgMEGNnQ==}
+  protocols@2.0.3:
+    resolution: {integrity: sha512-gaiv+zX9aE5TKgY2+Oa4PbR1kIXiuyqfYsHMslaJwEVYFT3ItVSrIchFZGwQGdvD0UucVXlxB/7Uq/VjKVRVZA==}
 
   pump@3.0.4:
     resolution: {integrity: sha512-VS7sjc6KR7e1ukRFhQSY5LM2uBWAUPiOPa/A3mkKmiMwSmRFUITt0xuj+/lesgnCv+dPIEYlkzrcyXgquIHMcA==}
@@ -3500,6 +3500,10 @@ packages:
     resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
+  tar@8.1.2:
+    resolution: {integrity: sha512-yzdgDKPqRFlEYBtTJVP91hT2zyTwadRzAALlGccmGhNYucV2iJyShQLTdSAh/YY9efLmjNjkktsvAwhVg6Sifw==}
+    engines: {node: '>=22'}
+
   temp-dir@3.0.0:
     resolution: {integrity: sha512-nHc6S/bwIilKHNRgK/3jlhDoIHcp45YgyiwcAk46Tr0LfEqGBVpmiAyuiuxeVE44m3mXnEeVhaipLOEWmH+Njw==}
     engines: {node: '>=14.16'}
@@ -3568,8 +3572,8 @@ packages:
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
-  undici@6.29.1:
-    resolution: {integrity: sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA==}
+  undici@6.29.2:
+    resolution: {integrity: sha512-C+UmjyhIX6k9Mtr3VtxoPU6FmxV44MSEX/y/TSJG67OkAAYdrCUyBf9V9WGGejinKm/x3vj9CYCTmF5NV0cq2w==}
     engines: {node: '>=18.17'}
 
   unicorn-magic@0.4.1:
@@ -4178,23 +4182,23 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@lerna-lite/cli@5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/run@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.11)':
+  '@lerna-lite/cli@5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/publish@5.9.1)(@lerna-lite/run@5.9.1)(@lerna-lite/version@5.9.1)(@types/node@26.6.11)':
     dependencies:
-      '@lerna-lite/core': 5.9.0(@types/node@26.6.11)
-      '@lerna-lite/init': 5.9.0(@types/node@26.6.11)
+      '@lerna-lite/core': 5.9.1(@types/node@26.6.11)
+      '@lerna-lite/init': 5.9.1(@types/node@26.6.11)
       '@lerna-lite/npmlog': 5.4.1
       dotenv: 18.0.10
       import-local: 3.2.0
       yargs: 18.2.0
     optionalDependencies:
-      '@lerna-lite/exec': 5.9.0(@lerna-lite/publish@5.9.0)(@lerna-lite/run@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.11)
-      '@lerna-lite/publish': 5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/run@5.9.0)(@types/node@26.6.11)(conventional-commits-filter@6.0.1)(supports-color@9.4.0)
-      '@lerna-lite/run': 5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.11)
-      '@lerna-lite/version': 5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/run@5.9.0)(@types/node@26.6.11)(conventional-commits-filter@6.0.1)
+      '@lerna-lite/exec': 5.9.1(@lerna-lite/publish@5.9.1)(@lerna-lite/run@5.9.1)(@lerna-lite/version@5.9.1)(@types/node@26.6.11)
+      '@lerna-lite/publish': 5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/run@5.9.1)(@types/node@26.6.11)(conventional-commits-filter@6.0.1)(supports-color@9.4.0)
+      '@lerna-lite/run': 5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/publish@5.9.1)(@lerna-lite/version@5.9.1)(@types/node@26.6.11)
+      '@lerna-lite/version': 5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/publish@5.9.1)(@lerna-lite/run@5.9.1)(@types/node@26.6.11)(conventional-commits-filter@6.0.1)
     transitivePeerDependencies:
       - '@types/node'
 
-  '@lerna-lite/core@5.9.0(@types/node@26.6.11)':
+  '@lerna-lite/core@5.9.1(@types/node@26.6.11)':
     dependencies:
       '@inquirer/expand': 5.2.1(@types/node@26.6.11)
       '@inquirer/input': 5.2.1(@types/node@26.6.11)
@@ -4214,11 +4218,11 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@lerna-lite/exec@5.9.0(@lerna-lite/publish@5.9.0)(@lerna-lite/run@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.11)':
+  '@lerna-lite/exec@5.9.1(@lerna-lite/publish@5.9.1)(@lerna-lite/run@5.9.1)(@lerna-lite/version@5.9.1)(@types/node@26.6.11)':
     dependencies:
-      '@lerna-lite/cli': 5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/run@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.11)
-      '@lerna-lite/core': 5.9.0(@types/node@26.6.11)
-      '@lerna-lite/profiler': 5.9.0(@types/node@26.6.11)
+      '@lerna-lite/cli': 5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/publish@5.9.1)(@lerna-lite/run@5.9.1)(@lerna-lite/version@5.9.1)(@types/node@26.6.11)
+      '@lerna-lite/core': 5.9.1(@types/node@26.6.11)
+      '@lerna-lite/profiler': 5.9.1(@types/node@26.6.11)
       dotenv: 18.0.10
     transitivePeerDependencies:
       - '@lerna-lite/list'
@@ -4228,9 +4232,9 @@ snapshots:
       - '@lerna-lite/watch'
       - '@types/node'
 
-  '@lerna-lite/init@5.9.0(@types/node@26.6.11)':
+  '@lerna-lite/init@5.9.1(@types/node@26.6.11)':
     dependencies:
-      '@lerna-lite/core': 5.9.0(@types/node@26.6.11)
+      '@lerna-lite/core': 5.9.1(@types/node@26.6.11)
       write-json-file: 7.0.0
     transitivePeerDependencies:
       - '@types/node'
@@ -4240,19 +4244,19 @@ snapshots:
       fast-string-width: 3.0.2
       signal-exit: 4.1.0
 
-  '@lerna-lite/profiler@5.9.0(@types/node@26.6.11)':
+  '@lerna-lite/profiler@5.9.1(@types/node@26.6.11)':
     dependencies:
-      '@lerna-lite/core': 5.9.0(@types/node@26.6.11)
+      '@lerna-lite/core': 5.9.1(@types/node@26.6.11)
       '@lerna-lite/npmlog': 5.4.1
     transitivePeerDependencies:
       - '@types/node'
 
-  '@lerna-lite/publish@5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/run@5.9.0)(@types/node@26.6.11)(conventional-commits-filter@6.0.1)(supports-color@9.4.0)':
+  '@lerna-lite/publish@5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/run@5.9.1)(@types/node@26.6.11)(conventional-commits-filter@6.0.1)(supports-color@9.4.0)':
     dependencies:
-      '@lerna-lite/cli': 5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/run@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.11)
-      '@lerna-lite/core': 5.9.0(@types/node@26.6.11)
+      '@lerna-lite/cli': 5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/publish@5.9.1)(@lerna-lite/run@5.9.1)(@lerna-lite/version@5.9.1)(@types/node@26.6.11)
+      '@lerna-lite/core': 5.9.1(@types/node@26.6.11)
       '@lerna-lite/npmlog': 5.4.1
-      '@lerna-lite/version': 5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/run@5.9.0)(@types/node@26.6.11)(conventional-commits-filter@6.0.1)
+      '@lerna-lite/version': 5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/publish@5.9.1)(@lerna-lite/run@5.9.1)(@types/node@26.6.11)(conventional-commits-filter@6.0.1)
       '@npmcli/arborist': 9.9.4(supports-color@9.4.0)
       '@npmcli/package-json': 7.0.5
       ci-info: 4.5.0
@@ -4263,7 +4267,7 @@ snapshots:
       npm-registry-fetch: 19.1.1(supports-color@9.4.0)
       pacote: 21.5.3(supports-color@9.4.0)
       ssri: 13.0.1
-      tar: 7.5.24
+      tar: 8.1.2
       verkit: 0.5.0
     transitivePeerDependencies:
       - '@lerna-lite/exec'
@@ -4274,12 +4278,12 @@ snapshots:
       - conventional-commits-filter
       - supports-color
 
-  '@lerna-lite/run@5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.11)':
+  '@lerna-lite/run@5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/publish@5.9.1)(@lerna-lite/version@5.9.1)(@types/node@26.6.11)':
     dependencies:
-      '@lerna-lite/cli': 5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/run@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.11)
-      '@lerna-lite/core': 5.9.0(@types/node@26.6.11)
+      '@lerna-lite/cli': 5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/publish@5.9.1)(@lerna-lite/run@5.9.1)(@lerna-lite/version@5.9.1)(@types/node@26.6.11)
+      '@lerna-lite/core': 5.9.1(@types/node@26.6.11)
       '@lerna-lite/npmlog': 5.4.1
-      '@lerna-lite/profiler': 5.9.0(@types/node@26.6.11)
+      '@lerna-lite/profiler': 5.9.1(@types/node@26.6.11)
     transitivePeerDependencies:
       - '@lerna-lite/exec'
       - '@lerna-lite/list'
@@ -4288,12 +4292,12 @@ snapshots:
       - '@lerna-lite/watch'
       - '@types/node'
 
-  '@lerna-lite/version@5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/run@5.9.0)(@types/node@26.6.11)(conventional-commits-filter@6.0.1)':
+  '@lerna-lite/version@5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/publish@5.9.1)(@lerna-lite/run@5.9.1)(@types/node@26.6.11)(conventional-commits-filter@6.0.1)':
     dependencies:
       '@conventional-changelog/git-client': 3.2.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)
       '@conventional-changelog/template': 1.4.1
-      '@lerna-lite/cli': 5.9.0(@lerna-lite/exec@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/run@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.11)
-      '@lerna-lite/core': 5.9.0(@types/node@26.6.11)
+      '@lerna-lite/cli': 5.9.1(@lerna-lite/exec@5.9.1)(@lerna-lite/publish@5.9.1)(@lerna-lite/run@5.9.1)(@lerna-lite/version@5.9.1)(@types/node@26.6.11)
+      '@lerna-lite/core': 5.9.1(@types/node@26.6.11)
       '@lerna-lite/npmlog': 5.4.1
       '@octokit/plugin-enterprise-rest': 6.0.1
       '@octokit/rest': 22.0.1
@@ -4302,7 +4306,7 @@ snapshots:
       conventional-changelog-writer: 9.3.0
       conventional-commits-parser: 7.1.4
       conventional-recommended-bump: 12.1.1
-      git-url-parse: 16.1.0
+      git-url-parse: 16.1.1
       handlebars: 4.7.10
       npm-package-arg: 13.0.2
       verkit: 0.5.0
@@ -4739,7 +4743,7 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       eslint-visitor-keys: 5.0.1
 
-  '@vercel/nft@1.11.18(supports-color@9.4.0)':
+  '@vercel/nft@1.11.20(supports-color@9.4.0)':
     dependencies:
       '@mapbox/node-pre-gyp': 2.0.3(supports-color@9.4.0)
       '@rollup/pluginutils': 5.6.0
@@ -4815,7 +4819,7 @@ snapshots:
 
   ava@8.6.0(supports-color@9.4.0):
     dependencies:
-      '@vercel/nft': 1.11.18(supports-color@9.4.0)
+      '@vercel/nft': 1.11.20(supports-color@9.4.0)
       acorn: 8.19.0
       acorn-walk: 8.3.5
       ansi-styles: 7.0.0
@@ -5175,7 +5179,7 @@ snapshots:
       cspell-glob: 10.7.0
       cspell-io: 10.7.0
       cspell-lib: 10.7.0
-      flatted: 3.5.1
+      flatted: 3.6.1
       semver: 7.8.6
       tinyglobby: 0.2.17
 
@@ -5440,12 +5444,12 @@ snapshots:
   flat-cache@6.1.23:
     dependencies:
       cacheable: 2.5.0
-      flatted: 3.5.1
+      flatted: 3.6.1
       hookified: 1.15.1
 
   flatpack-json@10.7.0: {}
 
-  flatted@3.5.1: {}
+  flatted@3.6.1: {}
 
   format@0.2.2: {}
 
@@ -5471,14 +5475,14 @@ snapshots:
 
   git-hooks-list@4.2.1: {}
 
-  git-up@8.1.1:
+  git-up@8.1.2:
     dependencies:
-      is-ssh: 1.4.1
+      is-ssh: 1.4.2
       parse-url: 9.2.0
 
-  git-url-parse@16.1.0:
+  git-url-parse@16.1.1:
     dependencies:
-      git-up: 8.1.1
+      git-up: 8.1.2
 
   glob-parent@5.1.2:
     dependencies:
@@ -5675,9 +5679,9 @@ snapshots:
 
   is-safe-filename@0.1.1: {}
 
-  is-ssh@1.4.1:
+  is-ssh@1.4.2:
     dependencies:
-      protocols: 2.0.2
+      protocols: 2.0.3
 
   is-stream@1.1.0: {}
 
@@ -5822,7 +5826,7 @@ snapshots:
       devlop: 1.1.0
       escape-string-regexp: 5.0.0
       mdast-util-from-markdown: 2.1.0(supports-color@9.4.0)
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
       micromark-extension-frontmatter: 2.0.0
     transitivePeerDependencies:
       - supports-color
@@ -5840,7 +5844,7 @@ snapshots:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
       mdast-util-from-markdown: 2.1.0(supports-color@9.4.0)
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
       micromark-util-normalize-identifier: 2.0.1
     transitivePeerDependencies:
       - supports-color
@@ -5849,7 +5853,7 @@ snapshots:
     dependencies:
       '@types/mdast': 4.0.4
       mdast-util-from-markdown: 2.1.0(supports-color@9.4.0)
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -5859,7 +5863,7 @@ snapshots:
       devlop: 1.1.0
       markdown-table: 3.1.0
       mdast-util-from-markdown: 2.1.0(supports-color@9.4.0)
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
       mdast-util-to-string: 4.0.0
       unist-util-visit: 5.2.0
     transitivePeerDependencies:
@@ -5870,7 +5874,7 @@ snapshots:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
       mdast-util-from-markdown: 2.1.0(supports-color@9.4.0)
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -5882,7 +5886,7 @@ snapshots:
       mdast-util-gfm-strikethrough: 2.0.1(supports-color@9.4.0)
       mdast-util-gfm-table: 2.0.1(supports-color@9.4.0)
       mdast-util-gfm-task-list-item: 2.0.1(supports-color@9.4.0)
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -5891,7 +5895,7 @@ snapshots:
       '@types/mdast': 4.0.4
       unist-util-is: 6.0.1
 
-  mdast-util-to-markdown@2.2.5:
+  mdast-util-to-markdown@2.2.6:
     dependencies:
       '@types/mdast': 4.0.4
       '@types/unist': 3.0.3
@@ -6211,7 +6215,7 @@ snapshots:
       semver: 7.8.6
       tar: 7.5.24
       tinyglobby: 0.2.17
-      undici: 6.29.1
+      undici: 6.29.2
       which: 6.0.1
 
   nopt@8.1.0:
@@ -6354,14 +6358,14 @@ snapshots:
       just-diff: 6.0.2
       just-diff-apply: 5.5.0
 
-  parse-path@7.1.0:
+  parse-path@7.1.1:
     dependencies:
-      protocols: 2.0.2
+      protocols: 2.0.3
 
   parse-url@9.2.0:
     dependencies:
       '@types/parse-path': 7.0.3
-      parse-path: 7.1.0
+      parse-path: 7.1.1
 
   path-exists@4.0.0: {}
 
@@ -6417,7 +6421,7 @@ snapshots:
 
   promise-call-limit@3.0.2: {}
 
-  protocols@2.0.2: {}
+  protocols@2.0.3: {}
 
   pump@3.0.4:
     dependencies:
@@ -6470,7 +6474,7 @@ snapshots:
   remark-stringify@11.0.0:
     dependencies:
       '@types/mdast': 4.0.4
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
       unified: 11.0.5
 
   remark@15.0.1(supports-color@9.4.0):
@@ -6660,6 +6664,8 @@ snapshots:
       minizlib: 3.1.0
       yallist: 5.0.0
 
+  tar@8.1.2: {}
+
   temp-dir@3.0.0: {}
 
   time-zone@1.0.0: {}
@@ -6718,7 +6724,7 @@ snapshots:
 
   undici-types@8.9.0: {}
 
-  undici@6.29.1: {}
+  undici@6.29.2: {}
 
   unicorn-magic@0.4.1: {}
 
