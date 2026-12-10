@@ -61,8 +61,9 @@ Agree on the shape of the solution before the details.
   thinking.
 - **Ask:** propose the sketch in a few lines, with one example: the cspell config a user writes and what cspell
   reports, or the command a contributor types and what the tool does.
-- **Do:** write `docs/designs/<feature>.md` from the guide's skeleton, add its line to `docs/designs/README.md`, and
-  commit. When a part can be read on its own, move to a folder as the guide's "Where it lives" says.
+- **Do:** write `docs/designs/<feature>/README.md` and `working-notes.md` from the guide's skeletons, add the
+  feature's line to `docs/designs/README.md`, and commit. When a part can be read on its own, give it its own file, as
+  the guide's "Where it lives" says.
 
 ### 5. Walk the design questions
 
@@ -74,14 +75,15 @@ Decide one thing at a time, in the groups of `docs/design-questions.md` that app
     it's flagged. Put your recommendation first, and say why.
   - Check facts before asking, such as with `pnpm exec cspell trace` or a test build, and bring the result.
   - "You decide" is an answer: propose a default, and record it.
-  - The user can defer: note it under Open questions, and come back to it before step 7.
+  - The user can defer: note it under the working notes' Open questions, and come back to it before step 7.
 - **Do:**
   - Give a question time when its answer could change the sketch or would be hard to undo. For anything else, propose
-    a default in one line.
+    a default in one line, and write it in the working notes.
   - A question with only one reasonable answer, once you look at the code, isn't a decision. Note it and move on.
   - A remark made in passing is often a standing rule. Confirm it, then record it where it applies:
     `docs/design-principles.md` or another doc under `docs/`, `CONTRIBUTING.md`, or `CLAUDE.md`.
-  - Update the Design section as each point is settled, with its reason. Commit when it's useful.
+  - Update the Design section as each point is settled, with its reason, and the working notes' To do. Commit when
+    it's useful.
 
 ### 6. Stop when the code is the easier answer
 
@@ -90,16 +92,17 @@ Hand the user a clear state, and leave building as a separate step.
 - **Do:** tell the user:
   - what was decided, and what was left open.
   - which names are still provisional. Each needs a decision, or an issue saying when it must be decided.
-  - where the work lives: the branch, and the worktree's path.
+  - where the work lives: the branch, the worktree's path, and the working notes, which hold what's left.
 - **Do:** stop at the design. A quick prototype is fine when it answers a question faster. Building is a separate step,
   such as with the `new-dictionary` skill.
 
 ### 7. Finish before merge
 
-Turn the working design into what the guide's "Before merge" describes.
+Turn the working design into what the guide's "Before the design merges" describes.
 
 - **Stop and ask:** wait until the user says the design is done.
-- **Do:** follow the guide's "Before merge". Settle or drop each open question with the user.
+- **Do:** follow the guide's "Before the design merges". Settle each open question the design depends on with the
+  user.
 - **Check:** start a subagent that is given only the paths of the design, and told not to read the code. Ask it to say
   what was decided, why, and how the decisions fit together, and to list gaps, contradictions, and anything it had to
   guess. If you can't start a subagent, write that request out in full for the user, with the paths and a note that
@@ -114,6 +117,8 @@ Turn the working design into what the guide's "Before merge" describes.
 Keep a merged design true when a decision changes.
 
 - **Do:** follow the guide's "Changing a merged design", on a branch set up as in step 2.
+- **Do:** a PR that builds part of the feature updates the working notes. The one that finishes it sets
+  `Status: finished`.
 
 ## Check a change
 

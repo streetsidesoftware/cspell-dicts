@@ -9,8 +9,8 @@ level: knows the repo's dictionaries and conventions
 > [!NOTE]
 > For maintainers and developers who want to know why a feature is shaped the way it is.
 
-Each file or folder here is the design of one feature: its decisions and the reasons for them. The code and the docs
-are the source of truth for how a feature behaves.
+Each folder here is the design of one feature: its decisions and the reasons for them. While a feature is built, its
+working notes sit next to it. The code and the docs are the source of truth for how a feature behaves.
 
 To write one, see:
 
@@ -20,6 +20,6 @@ To write one, see:
 
 ## Designs
 
-| Feature                                     | Description                                                                                 |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| [Create Dictionary](./create-dictionary.md) | What `pnpm create-dictionary` gives a new dictionary, and how its sources are kept current. |
+| Feature                                            | Description                                                                                 |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| [Create Dictionary](./create-dictionary/README.md) | What `pnpm create-dictionary` gives a new dictionary, and how its sources are kept current. |
