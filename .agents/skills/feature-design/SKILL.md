@@ -5,8 +5,8 @@ description: 'Designs a cspell-dicts change that has more than one reasonable an
 
 # feature-design
 
-Settles a design by interviewing the user one question at a time. The goal is a well-designed feature; the design file
-is a by-product. Read `docs/feature-design.md` first: it holds the process, and this skill adds only how to run it.
+Settles a design by interviewing the user one question at a time. The goal is a well-designed feature; the design and
+its working notes are by-products. Read `docs/feature-design.md` first: it holds the process, and this skill adds only how to run it.
 
 ## Workflow
 
@@ -103,7 +103,8 @@ Turn the working design into what the guide's "Before the design merges" describ
 - **Stop and ask:** wait until the user says the design is done.
 - **Do:** follow the guide's "Before the design merges". Settle each open question the design depends on with the
   user.
-- **Check:** start a subagent that is given only the paths of the design, and told not to read the code. Ask it to say
+- **Check:** start a subagent that is given only the paths of the design's files, not the working notes, and told not to read
+  the code. Ask it to say
   what was decided, why, and how the decisions fit together, and to list gaps, contradictions, and anything it had to
   guess. If you can't start a subagent, write that request out in full for the user, with the paths and a note that
   the reader has no other context. Ask them to run it in a new session and paste its report back, and wait for it.

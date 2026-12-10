@@ -14,7 +14,7 @@ working notes sit next to it. The code and the docs are the source of truth for 
 
 To write one, see:
 
-- [Designing a feature](../feature-design.md): when to write a design, the file, and how to work through it.
+- [Designing a feature](../feature-design.md): when to write a design, its two parts, and how to work through it.
 - [Design questions](../design-questions.md): the questions a design works through.
 - [Design principles](../design-principles.md): what every design is weighed against.
 

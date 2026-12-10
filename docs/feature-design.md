@@ -94,6 +94,7 @@ Anyone who works on the feature, a person or a coding agent, reads them to pick 
 updates them as they go. Keep them short and current. Git history keeps what changed.
 
 Keeping this detail out of the design keeps the design to its decisions, so later changes to the code don't touch it.
+Like the design, the working notes get an [audience header](./style.md#audience).
 
 ```markdown
 # <Feature>: working notes
@@ -118,7 +119,8 @@ source of truth.
 
 The status line says whether the feature is in progress or finished. The PR that finishes the feature sets it to
 `Status: finished`, and is the last one to edit the notes. After it, leave them as they are, or delete them if nothing
-in them helps anymore. A design without working notes is finished.
+in them helps anymore. A design without working notes is finished. A small feature that ships its design and code in
+one PR can skip them.
 
 ## How to design
 
@@ -153,7 +155,7 @@ the code shows a decision was wrong.
 
 ## Before the design merges
 
-Finish the design in the same PR, even when the feature isn't built yet. The working notes stay until the feature is.
+Finish the design in the same PR, even when the feature isn't built yet. The working notes stay until the feature is finished.
 
 - Add a `tl;dr` at the top: the choices that matter, in short, plain sentences.
 - Add a line saying that the code and docs are the source of truth.
@@ -166,7 +168,7 @@ Finish the design in the same PR, even when the feature isn't built yet. The wor
 - Put what isn't built yet in the working notes' To do, and link to the working notes from the `README.md`.
 - The `tl;dr` and that line go in the `README.md`. Finish each other design file the same way, and delete one that
   no longer adds anything.
-- Have someone new to the feature read only the design, without the code. They should be able to say what was decided,
+- Have someone new to the feature read only the design, without the working notes or the code. They should be able to say what was decided,
   why, and how the decisions fit together.
 
 If the design set a rule that holds beyond this feature, add it to the [design principles](./design-principles.md) or
@@ -180,7 +182,7 @@ changed. The working notes track what's built.
 - Rewrite the decision in place. Say what showed the old choice was wrong, if that would save the next person from
   repeating it.
 - Delete a part that no longer applies. Git history keeps it.
-- A larger change reopens the feature: give it working notes again, with `Status: in progress`.
+- A larger change reopens the feature: set its working notes back to `Status: in progress`, or start new ones.
 
 ## With Claude Code
 

@@ -72,7 +72,7 @@ Two facts about dictionaries shape the design:
 ## Design
 
 A contributor gives everything at creation, as options or in the prompts. Both produce the same dictionary, except
-that only an option enables a dictionary for every file. Some outcomes aren't in the prompts [yet](#not-built-yet).
+that only an option enables a dictionary for every file. Some outcomes aren't in the prompts [yet](./working-notes.md).
 
 ```sh
 pnpm create-dictionary en_XX \
