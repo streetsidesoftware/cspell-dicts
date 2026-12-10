@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.2.10](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-fullstack@3.2.9...@cspell/dict-fullstack@3.2.10) (2026-12-10)
+
+
+### Updates and Bug Fixes
+
+* **fullstack:** add framework identifiers ([#6135](https://github.com/streetsidesoftware/cspell-dicts/issues/6135)) ([b1d9351](https://github.com/streetsidesoftware/cspell-dicts/commit/b1d9351610032f743d58b15d006e12bfee92f58c))
+
 ## [3.2.9](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-fullstack@3.2.8...@cspell/dict-fullstack@3.2.9) (2026-03-22)
 
 

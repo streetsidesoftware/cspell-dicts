@@ -1,5 +1,14 @@
 # Change Log
 
+## [2.0.19](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-markdown@2.0.18...@cspell/dict-markdown@2.0.19) (2026-12-10)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * peerDependencies
+    * @cspell/dict-css bumped to 4.1.3
+
 ## [2.0.18](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-markdown@2.0.17...@cspell/dict-markdown@2.0.18) (2026-08-19)
 
 

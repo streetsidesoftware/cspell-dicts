@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [7.2.2](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-cpp@7.2.1...@cspell/dict-cpp@7.2.2) (2026-12-10)
+
+
+### Updates and Bug Fixes
+
+* **software-terms:** add common development terms ([#6131](https://github.com/streetsidesoftware/cspell-dicts/issues/6131)) ([cface3e](https://github.com/streetsidesoftware/cspell-dicts/commit/cface3e44252520d36c8d445af0f2d9dacb06678))
+
 ## [7.2.1](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-cpp@7.2.0...@cspell/dict-cpp@7.2.1) (2026-11-22)
 
 

@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.0.16](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-dotnet@5.0.15...@cspell/dict-dotnet@5.0.16) (2026-12-10)
+
+
+### Updates and Bug Fixes
+
+* **dotnet:** add configuration and spreadsheet terms ([#6136](https://github.com/streetsidesoftware/cspell-dicts/issues/6136)) ([b7744d1](https://github.com/streetsidesoftware/cspell-dicts/commit/b7744d14397b6890a41f8615281560baaaf0eb02))
+
 ## [5.0.15](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-dotnet@5.0.14...@cspell/dict-dotnet@5.0.15) (2026-09-12)
 
 

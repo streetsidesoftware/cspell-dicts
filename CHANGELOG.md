@@ -1,5 +1,27 @@
 # Release Notes
 
+## [35.1.6](https://github.com/streetsidesoftware/cspell-dicts/compare/cspell-dicts@35.1.5...cspell-dicts@35.1.6) (2026-12-10)
+
+
+### Updates and Bug Fixes
+
+* **css:** add BlinkMacSystemFont ([#6133](https://github.com/streetsidesoftware/cspell-dicts/issues/6133)) ([54cceca](https://github.com/streetsidesoftware/cspell-dicts/commit/54cceca831ed15a451ef9385452223477f053b0f))
+* **dotnet:** add configuration and spreadsheet terms ([#6136](https://github.com/streetsidesoftware/cspell-dicts/issues/6136)) ([b7744d1](https://github.com/streetsidesoftware/cspell-dicts/commit/b7744d14397b6890a41f8615281560baaaf0eb02))
+* **fullstack:** add framework identifiers ([#6135](https://github.com/streetsidesoftware/cspell-dicts/issues/6135)) ([b1d9351](https://github.com/streetsidesoftware/cspell-dicts/commit/b1d9351610032f743d58b15d006e12bfee92f58c))
+* **gaming-terms:** add playthrough ([#6137](https://github.com/streetsidesoftware/cspell-dicts/issues/6137)) ([4ec76f6](https://github.com/streetsidesoftware/cspell-dicts/commit/4ec76f6fc45da0e8789f338f82469143144666a8))
+* **git:** add signing and diff terms ([#6132](https://github.com/streetsidesoftware/cspell-dicts/issues/6132)) ([b7121ec](https://github.com/streetsidesoftware/cspell-dicts/commit/b7121ecd5e67f5d68fe5bf408ccfec156255720d))
+* **npm:** add frontend packages ([#6134](https://github.com/streetsidesoftware/cspell-dicts/issues/6134)) ([5df893e](https://github.com/streetsidesoftware/cspell-dicts/commit/5df893e563b6515cdf9819adfb1a1fda878f33ad))
+* **software-terms:** add autobuild, autolinks, buildscript, coverallsapp, setext, and stringifying ([#6145](https://github.com/streetsidesoftware/cspell-dicts/issues/6145)) ([d21b30f](https://github.com/streetsidesoftware/cspell-dicts/commit/d21b30f9734c9eb2cea4e45c34fcdba44e54fe47))
+* **software-terms:** add common development terms ([#6131](https://github.com/streetsidesoftware/cspell-dicts/issues/6131)) ([cface3e](https://github.com/streetsidesoftware/cspell-dicts/commit/cface3e44252520d36c8d445af0f2d9dacb06678))
+* Workflow Bot -- Update Dictionaries ([#6138](https://github.com/streetsidesoftware/cspell-dicts/issues/6138)) ([90a9587](https://github.com/streetsidesoftware/cspell-dicts/commit/90a9587407c240bf7903add76eb38a3abdcdc148))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @cspell/dict-cspell-bundle bumped to 2.0.90
+
 ## [35.1.5](https://github.com/streetsidesoftware/cspell-dicts/compare/cspell-dicts@35.1.4...cspell-dicts@35.1.5) (2026-12-05)
 
 
