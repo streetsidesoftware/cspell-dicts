@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.2.61](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-npm@5.2.60...@cspell/dict-npm@5.2.61) (2026-12-10)
+
+
+### Updates and Bug Fixes
+
+* **npm:** add frontend packages ([#6134](https://github.com/streetsidesoftware/cspell-dicts/issues/6134)) ([5df893e](https://github.com/streetsidesoftware/cspell-dicts/commit/5df893e563b6515cdf9819adfb1a1fda878f33ad))
+* Workflow Bot -- Update Dictionaries ([#6138](https://github.com/streetsidesoftware/cspell-dicts/issues/6138)) ([90a9587](https://github.com/streetsidesoftware/cspell-dicts/commit/90a9587407c240bf7903add76eb38a3abdcdc148))
+
 ## [5.2.60](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-npm@5.2.59...@cspell/dict-npm@5.2.60) (2026-12-01)
 
 

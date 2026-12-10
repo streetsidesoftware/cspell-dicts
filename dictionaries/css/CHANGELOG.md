@@ -22,6 +22,13 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 
 
+## [4.1.3](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-css@4.1.2...@cspell/dict-css@4.1.3) (2026-12-10)
+
+
+### Updates and Bug Fixes
+
+* **css:** add BlinkMacSystemFont ([#6133](https://github.com/streetsidesoftware/cspell-dicts/issues/6133)) ([54cceca](https://github.com/streetsidesoftware/cspell-dicts/commit/54cceca831ed15a451ef9385452223477f053b0f))
+
 ## [4.1.2](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-css@4.1.1...@cspell/dict-css@4.1.2) (2026-05-23)
 
 

@@ -1,5 +1,23 @@
 # Change Log
 
+## [2.0.90](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-cspell-bundle@2.0.89...@cspell/dict-cspell-bundle@2.0.90) (2026-12-10)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @cspell/dict-cpp bumped to 7.2.2
+    * @cspell/dict-css bumped to 4.1.3
+    * @cspell/dict-dotnet bumped to 5.0.16
+    * @cspell/dict-en-common-misspellings bumped to 2.2.9
+    * @cspell/dict-fullstack bumped to 3.2.10
+    * @cspell/dict-gaming-terms bumped to 1.1.4
+    * @cspell/dict-git bumped to 3.1.3
+    * @cspell/dict-markdown bumped to 2.0.19
+    * @cspell/dict-npm bumped to 5.2.61
+    * @cspell/dict-software-terms bumped to 5.4.14
+
 ## [2.0.89](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-cspell-bundle@2.0.88...@cspell/dict-cspell-bundle@2.0.89) (2026-12-05)
 
 

@@ -1,5 +1,12 @@
 # Change Log
 
+## [1.1.4](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-gaming-terms@1.1.3...@cspell/dict-gaming-terms@1.1.4) (2026-12-10)
+
+
+### Updates and Bug Fixes
+
+* **gaming-terms:** add playthrough ([#6137](https://github.com/streetsidesoftware/cspell-dicts/issues/6137)) ([4ec76f6](https://github.com/streetsidesoftware/cspell-dicts/commit/4ec76f6fc45da0e8789f338f82469143144666a8))
+
 ## [1.1.3](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-gaming-terms@1.1.2...@cspell/dict-gaming-terms@1.1.3) (2026-10-01)
 
 
