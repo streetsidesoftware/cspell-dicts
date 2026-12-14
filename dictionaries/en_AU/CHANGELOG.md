@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.1.33](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-au@1.1.32...@cspell/dict-en-au@1.1.33) (2026-12-14)
+
+
+### Updates and Bug Fixes
+
+* Workflow Bot -- Build Dictionaries ([#6150](https://github.com/streetsidesoftware/cspell-dicts/issues/6150)) ([87195fa](https://github.com/streetsidesoftware/cspell-dicts/commit/87195fa6765190ebf4e4ae8d6768cc305238620c))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @cspell/dict-en-shared bumped to 1.0.60
+
 ## [1.1.32](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-au@1.1.31...@cspell/dict-en-au@1.1.32) (2026-12-01)
 
 

@@ -1,5 +1,12 @@
 # Change Log
 
+## [1.0.60](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-shared@1.0.59...@cspell/dict-en-shared@1.0.60) (2026-12-14)
+
+
+### Updates and Bug Fixes
+
+* **en_shared:** add common UI and media word forms ([#6130](https://github.com/streetsidesoftware/cspell-dicts/issues/6130)) ([e9eba33](https://github.com/streetsidesoftware/cspell-dicts/commit/e9eba3393f6efff54c6c81c31c34cdb3813a3232))
+
 ## [1.0.59](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-shared@1.0.58...@cspell/dict-en-shared@1.0.59) (2026-12-01)
 
 

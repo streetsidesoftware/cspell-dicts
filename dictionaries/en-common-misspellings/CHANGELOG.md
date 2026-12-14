@@ -1,5 +1,13 @@
 # Change Log
 
+## [2.2.9](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-common-misspellings@2.2.8...@cspell/dict-en-common-misspellings@2.2.9) (2026-12-14)
+
+
+### Updates and Bug Fixes
+
+* **en_shared:** add common UI and media word forms ([#6130](https://github.com/streetsidesoftware/cspell-dicts/issues/6130)) ([e9eba33](https://github.com/streetsidesoftware/cspell-dicts/commit/e9eba3393f6efff54c6c81c31c34cdb3813a3232))
+* **software-terms:** add autobuild, autolinks, buildscript, coverallsapp, setext, and stringifying ([#6145](https://github.com/streetsidesoftware/cspell-dicts/issues/6145)) ([d21b30f](https://github.com/streetsidesoftware/cspell-dicts/commit/d21b30f9734c9eb2cea4e45c34fcdba44e54fe47))
+
 ## [2.2.8](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-common-misspellings@2.2.7...@cspell/dict-en-common-misspellings@2.2.8) (2026-12-01)
 
 

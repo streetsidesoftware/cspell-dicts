@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.4.45](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en_us@4.4.44...@cspell/dict-en_us@4.4.45) (2026-12-14)
+
+
+### Updates and Bug Fixes
+
+* Workflow Bot -- Build Dictionaries ([#6150](https://github.com/streetsidesoftware/cspell-dicts/issues/6150)) ([87195fa](https://github.com/streetsidesoftware/cspell-dicts/commit/87195fa6765190ebf4e4ae8d6768cc305238620c))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @cspell/dict-en-shared bumped to 1.0.60
+
 ## [4.4.44](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en_us@4.4.43...@cspell/dict-en_us@4.4.44) (2026-12-01)
 
 
