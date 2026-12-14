@@ -3,6 +3,22 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.4.14](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-software-terms@5.4.13...@cspell/dict-software-terms@5.4.14) (2026-12-14)
+
+
+### Updates and Bug Fixes
+
+* **en_shared:** add common UI and media word forms ([#6130](https://github.com/streetsidesoftware/cspell-dicts/issues/6130)) ([e9eba33](https://github.com/streetsidesoftware/cspell-dicts/commit/e9eba3393f6efff54c6c81c31c34cdb3813a3232))
+* **software-terms:** add autobuild, autolinks, buildscript, coverallsapp, setext, and stringifying ([#6145](https://github.com/streetsidesoftware/cspell-dicts/issues/6145)) ([d21b30f](https://github.com/streetsidesoftware/cspell-dicts/commit/d21b30f9734c9eb2cea4e45c34fcdba44e54fe47))
+* **software-terms:** add common development terms ([#6131](https://github.com/streetsidesoftware/cspell-dicts/issues/6131)) ([cface3e](https://github.com/streetsidesoftware/cspell-dicts/commit/cface3e44252520d36c8d445af0f2d9dacb06678))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @cspell/dict-en-common-misspellings bumped to 2.2.9
+
 ## [5.4.13](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-software-terms@5.4.12...@cspell/dict-software-terms@5.4.13) (2026-12-05)
 
 
