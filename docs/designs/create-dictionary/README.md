@@ -17,10 +17,10 @@ that a maintainer can merge after review.
 - Every new dictionary has a description of its words and samples that test it. A locale or language-id enables it,
   when one applies. A language-id refers to the file type, like Python or JavaScript. Otherwise it stays disabled until
   users add it, or a maintainer decides to enable it for every file.
-- Sources on GitHub or npm are meant to follow upstream through a weekly sync. That part is
-  [not built yet](#not-built-yet).
+- Sources on GitHub or npm follow upstream through a weekly sync.
 
-The code and [Creating a dictionary](../guides/new-dictionary.md) are the source of truth for how the tool behaves.
+The code and [Creating a dictionary](../../guides/new-dictionary.md) are the source of truth for how the tool behaves.
+What's left to build is in the [working notes](./working-notes.md).
 
 ## Why
 
@@ -72,7 +72,7 @@ Two facts about dictionaries shape the design:
 ## Design
 
 A contributor gives everything at creation, as options or in the prompts. Both produce the same dictionary, except
-that only an option enables a dictionary for every file. Some outcomes aren't in the prompts [yet](#not-built-yet).
+that only an option enables a dictionary for every file. Some outcomes aren't in the prompts [yet](./working-notes.md).
 
 ```sh
 pnpm create-dictionary en_XX \
@@ -174,7 +174,7 @@ This creates the dictionary, disabled, and says so. The repo has three shapes, a
 | When users add it       | `--no-language-settings`, or nothing given    | `google`, `en-slang` |
 
 - **Disabled is the fallback, not an error.** Enabling a dictionary accepts its words, so
-  [it has to be a choice](../design-principles.md#enabling-a-dictionary-is-an-explicit-choice). A locale or file type is
+  [it has to be a choice](../../design-principles.md#enabling-a-dictionary-is-an-explicit-choice). A locale or file type is
   that choice, and a locale name counts as giving a locale. With none of them, nothing was chosen, and disabled is the
   state that accepts nothing. The dictionary still works once a user adds it.
 - **Disabled differs from a missing source, which stays an error.** Only the contributor can supply a source, while a
@@ -191,6 +191,14 @@ This creates the dictionary, disabled, and says so. The repo has three shapes, a
 - **A locale comes from a name only when the whole name is one.** `en_AU` and `german` are safe. A start such as `it` in
   `it-terms` can be a coincidence, and a wrong guess would enable the dictionary. A given file type also rules it out, since it says the dictionary isn't
   for a natural language.
+- **The prompts ask for the kind first, then when it's enabled.** The kinds are natural language, programming or file
+  type, and specialized. The second question's answers depend on the kind: that locale or those file types, or only
+  when a user adds it. A specialized dictionary gets no second question, and stays disabled. They're separate questions
+  because choosing a natural language shouldn't by itself mean enabling for it.
+- **A dictionary has a locale of its own.** cspell uses it for suggestions and casing rules, whether or not the
+  dictionary is enabled for that locale, and adding samples reads it to pick the Wikipedia language. `--locale` sets it
+  too, normalized, and from a list the most specific one, so `de,de_CH` gives `de-CH`. `--dictionary-locale` sets only
+  that.
 
 ### Contributors and keywords
 
@@ -277,27 +285,5 @@ back another dictionary's update.
 - **Afterwards, weekly for now.** Upstream changes arrive together in one PR.
 - **One failure doesn't hold back the rest.** The PR opens with whatever synced, and the run is marked failed. The
   dictionaries that failed catch up the next week.
-
-## Not built yet
-
-Everything above is built, except these parts of [How a dictionary is enabled](#how-a-dictionary-is-enabled):
-
-- The prompts. Today they ask only whether a dictionary is for a natural language or for file types. They'll ask for its
-  kind first: natural language, programming or file type, or specialized. A separate question then asks when it's
-  enabled, with answers that depend on the kind: that locale or those file types, or only when a user adds it. A
-  specialized dictionary gets no such question, and stays disabled. They're separate because choosing a natural language
-  shouldn't by itself mean enabling for it.
-- The dictionary locale. `--locale` will also set the dictionary's own locale, normalized, and from a list the most
-  specific one, so `de,de_CH` gives `de-CH`. `--dictionary-locale` will set only that. cspell uses it for suggestions and
-  casing rules, whether or not the dictionary is enabled for that locale. Adding samples later will read it too. Today
-  that step finds a language only in the language settings, so a dictionary without them gets no Wikipedia article.
-
-And these parts of the last three sections:
-
-- Sources defined by GitHub repository or npm package at creation, and fetched before anything is written.
-- The one sync command that reads `src/sources.yaml`, with npm sources through jsDelivr.
-- In the sync of a GitHub source: the check that a file exists locally, notes on gone files, the size cap, and files
-  whose local path differs from their upstream path.
-- A weekly update for new dictionaries, and Update Dictionaries carrying on past a dictionary that fails.
 
 <!-- cspell:ignore marcoagpinto wooorm -->
