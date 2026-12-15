@@ -1,5 +1,19 @@
 # Release Notes
 
+## [35.1.9](https://github.com/streetsidesoftware/cspell-dicts/compare/cspell-dicts@35.1.8...cspell-dicts@35.1.9) (2026-12-15)
+
+
+### Updates and Bug Fixes
+
+* **software-terms:** add wireapp and 131 common development tools ([#6161](https://github.com/streetsidesoftware/cspell-dicts/issues/6161)) ([5f34271](https://github.com/streetsidesoftware/cspell-dicts/commit/5f342716a11d7e10f2d520f3e8e99babd4939c20))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @cspell/dict-cspell-bundle bumped to 2.0.93
+
 ## [35.1.8](https://github.com/streetsidesoftware/cspell-dicts/compare/cspell-dicts@35.1.7...cspell-dicts@35.1.8) (2026-12-15)
 
 
