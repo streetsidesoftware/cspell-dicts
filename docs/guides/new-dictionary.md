@@ -287,7 +287,7 @@ Other keywords people search npm for. Repeat the option for each one.
 pnpm create-dictionary go --keyword golang
 ```
 
-Every dictionary already has the keywords cspell, cspell-ext, dictionary, and spelling. Its name and friendly name are
+Every dictionary already has the keywords cspell, cspell-dictionary, cspell-ext, dictionary, and spelling. Its name and friendly name are
 keywords too. These options add to that list.
 
 When the command asks, separate several keywords with commas. One `--keyword` can't be empty or hold a comma.
