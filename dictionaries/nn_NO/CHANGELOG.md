@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-nn-no@1.0.0...@cspell/dict-nn-no@1.0.1) (2026-12-15)
+
+
+### Updates and Bug Fixes
+
+* add the cspell-dictionary keyword to dictionaries on npm ([#6156](https://github.com/streetsidesoftware/cspell-dicts/issues/6156)) ([4506c46](https://github.com/streetsidesoftware/cspell-dicts/commit/4506c4652f4962f0f9278b21907d5667141c8ba7))
+
 ## [1.0.0](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-nn-no@0.0.1-alpha.0...@cspell/dict-nn-no@1.0.0) (2026-11-05)
 
 
