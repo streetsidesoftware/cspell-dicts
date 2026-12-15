@@ -22,6 +22,13 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 
 
+## [3.0.7](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-city-names-finland@3.0.6...@cspell/dict-city-names-finland@3.0.7) (2026-12-15)
+
+
+### Updates and Bug Fixes
+
+* add the cspell-dictionary keyword to dictionaries on npm ([#6156](https://github.com/streetsidesoftware/cspell-dicts/issues/6156)) ([4506c46](https://github.com/streetsidesoftware/cspell-dicts/commit/4506c4652f4962f0f9278b21907d5667141c8ba7))
+
 ## [3.0.6](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-city-names-finland@3.0.5...@cspell/dict-city-names-finland@3.0.6) (2025-07-19)
 
 
