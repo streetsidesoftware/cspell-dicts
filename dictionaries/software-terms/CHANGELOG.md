@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.4.16](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-software-terms@5.4.15...@cspell/dict-software-terms@5.4.16) (2026-12-15)
+
+
+### Updates and Bug Fixes
+
+* **software-terms:** add wireapp and 131 common development tools ([#6161](https://github.com/streetsidesoftware/cspell-dicts/issues/6161)) ([5f34271](https://github.com/streetsidesoftware/cspell-dicts/commit/5f342716a11d7e10f2d520f3e8e99babd4939c20))
+
 ## [5.4.15](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-software-terms@5.4.14...@cspell/dict-software-terms@5.4.15) (2026-12-15)
 
 
