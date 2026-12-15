@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.0.10](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-ro-ro@2.0.9...@cspell/dict-ro-ro@2.0.10) (2026-12-15)
+
+
+### Updates and Bug Fixes
+
+* add the cspell-dictionary keyword to the remaining dictionaries ([#6157](https://github.com/streetsidesoftware/cspell-dicts/issues/6157)) ([d8995a9](https://github.com/streetsidesoftware/cspell-dicts/commit/d8995a9b69711f1a3506a74d6cc2bb0104552695))
+
 ## [2.0.9](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-ro-ro@2.0.8...@cspell/dict-ro-ro@2.0.9) (2026-10-23)
 
 
