@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.5.5](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-python@4.5.4...@cspell/dict-python@4.5.5) (2026-12-15)
+
+
+### Updates and Bug Fixes
+
+* add the cspell-dictionary keyword to dictionaries on npm ([#6156](https://github.com/streetsidesoftware/cspell-dicts/issues/6156)) ([4506c46](https://github.com/streetsidesoftware/cspell-dicts/commit/4506c4652f4962f0f9278b21907d5667141c8ba7))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @cspell/dict-data-science bumped to 2.0.18
+
 ## [4.5.4](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-python@4.5.3...@cspell/dict-python@4.5.4) (2026-11-12)
 
 

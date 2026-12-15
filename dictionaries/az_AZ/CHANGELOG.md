@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.0.1](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-az-az@2.0.0...@cspell/dict-az-az@2.0.1) (2026-12-15)
+
+
+### Updates and Bug Fixes
+
+* add the cspell-dictionary keyword to dictionaries on npm ([#6156](https://github.com/streetsidesoftware/cspell-dicts/issues/6156)) ([4506c46](https://github.com/streetsidesoftware/cspell-dicts/commit/4506c4652f4962f0f9278b21907d5667141c8ba7))
+
 ## [2.0.0](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-az-az@1.1.1...@cspell/dict-az-az@2.0.0) (2026-10-15)
 
 
