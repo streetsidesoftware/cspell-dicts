@@ -22,6 +22,13 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 
 
+## [3.1.3](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-scientific-terms-us@3.1.2...@cspell/dict-scientific-terms-us@3.1.3) (2026-12-15)
+
+
+### Updates and Bug Fixes
+
+* add the cspell-dictionary keyword to dictionaries on npm ([#6156](https://github.com/streetsidesoftware/cspell-dicts/issues/6156)) ([4506c46](https://github.com/streetsidesoftware/cspell-dicts/commit/4506c4652f4962f0f9278b21907d5667141c8ba7))
+
 ## [3.1.2](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-scientific-terms-us@3.1.1...@cspell/dict-scientific-terms-us@3.1.2) (2026-10-20)
 
 

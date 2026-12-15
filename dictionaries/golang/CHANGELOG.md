@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.0.31](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-golang@6.0.30...@cspell/dict-golang@6.0.31) (2026-12-15)
+
+
+### Updates and Bug Fixes
+
+* add the cspell-dictionary keyword to dictionaries on npm ([#6156](https://github.com/streetsidesoftware/cspell-dicts/issues/6156)) ([4506c46](https://github.com/streetsidesoftware/cspell-dicts/commit/4506c4652f4962f0f9278b21907d5667141c8ba7))
+
 ## [6.0.30](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-golang@6.0.29...@cspell/dict-golang@6.0.30) (2026-11-22)
 
 

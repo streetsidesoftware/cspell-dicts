@@ -22,6 +22,13 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 
 
+## [3.0.8](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-vi-vn@3.0.7...@cspell/dict-vi-vn@3.0.8) (2026-12-15)
+
+
+### Updates and Bug Fixes
+
+* add the cspell-dictionary keyword to dictionaries on npm ([#6156](https://github.com/streetsidesoftware/cspell-dicts/issues/6156)) ([4506c46](https://github.com/streetsidesoftware/cspell-dicts/commit/4506c4652f4962f0f9278b21907d5667141c8ba7))
+
 ## [3.0.7](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-vi-vn@3.0.6...@cspell/dict-vi-vn@3.0.7) (2026-10-13)
 
 
