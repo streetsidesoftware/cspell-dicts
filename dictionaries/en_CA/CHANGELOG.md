@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.72](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-ca@1.0.71...@cspell/dict-en-ca@1.0.72) (2026-12-15)
+
+
+### Updates and Bug Fixes
+
+* add the cspell-dictionary keyword to the remaining dictionaries ([#6157](https://github.com/streetsidesoftware/cspell-dicts/issues/6157)) ([d8995a9](https://github.com/streetsidesoftware/cspell-dicts/commit/d8995a9b69711f1a3506a74d6cc2bb0104552695))
+
 ## [1.0.71](https://github.com/streetsidesoftware/cspell-dicts/compare/@cspell/dict-en-ca@1.0.70...@cspell/dict-en-ca@1.0.71) (2026-12-14)
 
 

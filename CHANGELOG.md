@@ -1,5 +1,20 @@
 # Release Notes
 
+## [35.1.8](https://github.com/streetsidesoftware/cspell-dicts/compare/cspell-dicts@35.1.7...cspell-dicts@35.1.8) (2026-12-15)
+
+
+### Updates and Bug Fixes
+
+* add the cspell-dictionary keyword to the remaining dictionaries ([#6157](https://github.com/streetsidesoftware/cspell-dicts/issues/6157)) ([d8995a9](https://github.com/streetsidesoftware/cspell-dicts/commit/d8995a9b69711f1a3506a74d6cc2bb0104552695))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @cspell/dict-cspell-bundle bumped to 2.0.92
+    * @internal/create-dictionary bumped to 1.0.1
+
 ## [35.1.7](https://github.com/streetsidesoftware/cspell-dicts/compare/cspell-dicts@35.1.6...cspell-dicts@35.1.7) (2026-12-15)
 
 
