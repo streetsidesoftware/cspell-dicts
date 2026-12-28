@@ -207,7 +207,7 @@ importers:
         version: 26.6.12
       ava:
         specifier: ^8.6.0
-        version: 8.6.0(supports-color@9.4.0)
+        version: 8.6.1(supports-color@9.4.0)
       cpy-cli:
         specifier: ^7.0.0
         version: 7.0.0
@@ -243,7 +243,7 @@ importers:
         version: 2.2.3
       prettier:
         specifier: ^3.10.2
-        version: 3.10.2
+        version: 3.10.3
       shx:
         specifier: ^0.4.0
         version: 0.4.0
@@ -261,7 +261,7 @@ importers:
     dependencies:
       ava:
         specifier: ^8.6.0
-        version: 8.6.0(supports-color@9.4.0)
+        version: 8.6.1(supports-color@9.4.0)
       cspell:
         specifier: ^10.7.0
         version: 10.7.0
@@ -270,7 +270,7 @@ importers:
         version: 10.7.0
       glob:
         specifier: ^15.0.3
-        version: 15.0.3
+        version: 15.0.12
 
   dictionaries/ada: {}
 
@@ -948,7 +948,7 @@ importers:
         version: 7.0.8
       '@streetsidesoftware/markdown-toolkit':
         specifier: ^2.2.2
-        version: 2.2.2(supports-color@9.4.0)
+        version: 2.2.3(supports-color@9.4.0)
       commander:
         specifier: ^15.1.0
         version: 15.1.0
@@ -978,13 +978,13 @@ importers:
         version: 2.2.3
       prettier:
         specifier: ^3.10.2
-        version: 3.10.2
+        version: 3.10.3
       shelljs:
         specifier: ^0.10.0
         version: 0.10.0
       sort-package-json:
         specifier: ^4.1.0
-        version: 4.1.0
+        version: 4.2.1
       yaml:
         specifier: ^2.9.1
         version: 2.9.1
@@ -1525,6 +1525,9 @@ packages:
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
+  '@isaacs/nonrecursive-glob-match@1.1.11':
+    resolution: {integrity: sha512-sOusAQgGncjOTVw+B4F9fZOiyW4Azu+iMCg7zGOSCCUE6G3NgYL7FITkl2vb1sKbSTbZq+7vbd9OYqcGi4ls2g==}
+
   '@isaacs/string-locale-compare@1.1.0':
     resolution: {integrity: sha512-SQ7Kzhh9+D+ZW9MA0zkYv3VXhIDNx+LzM6EJ+/65I3QY+enU6Itte7E5XX7EWrqLW2FN4n06GWzBnPoC3th2aQ==}
 
@@ -1787,12 +1790,16 @@ packages:
     resolution: {integrity: sha512-4MYCw4F+xdLJgBaPYQ8fxbCqwZpjUBPVJbXvLw9b9HNkcuTV3JmoajsYibKgvP92RKqjXUtqwF5tIfK9oRMuEg==}
     engines: {node: '>=22.18.0'}
 
-  '@streetsidesoftware/markdown-toolkit@2.2.2':
-    resolution: {integrity: sha512-HojSpESuM7XtCgTZyG0ppjuNtGpZ/b5ksgjktTcOC15fL/hug22DtC/CJIEbaDZQfJ3xdqKEbEuXBkBo7++lvA==}
+  '@streetsidesoftware/markdown-toolkit@2.2.3':
+    resolution: {integrity: sha512-N3bhwWTVgUKeHDJkfCgNZNFieXnXxeXM4SxTSAo7RPoZ56VtUFR2DXEH602S6RwlIaCjuIKjiKsBBweVWkT/6Q==}
     engines: {node: '>=22.18.0'}
 
   '@streetsidesoftware/placeholders@1.1.2':
     resolution: {integrity: sha512-rSQxZqtYtOhS4FFbgZlPpOSU9PjJZdg1a7KMTvUMrLWAULH1Q1KWxeb+cxI/UrOLKjXY/dLn8fQ1+CYyjaUxuA==}
+    engines: {node: '>=22.18.0'}
+
+  '@streetsidesoftware/placeholders@1.1.3':
+    resolution: {integrity: sha512-81g4uSuiS8Hl2VDVo9Z6ZNgwyTCwKr+4GAo9IeAXrCKav5zK9SmhpeDar25MwWwlHdRqZ1M/YVII0z160t6Whw==}
     engines: {node: '>=22.18.0'}
 
   '@streetsidesoftware/unindent@1.0.1':
@@ -1985,8 +1992,8 @@ packages:
   async-sema@3.1.1:
     resolution: {integrity: sha512-tLRNUXati5MFePdAk8dw7Qt7DpxPB60ofAgn8WRhW6a2rcimZnYBP9oxHiv0OHy+Wz7kPMG+t4LGdt31+4EmGg==}
 
-  ava@8.6.0:
-    resolution: {integrity: sha512-+dL6qq7ptAtq2Oci0DwgBwMFzyTvEJgl+aLhEFIGUAE5PXU3iTCib5LQ2JBBb3iESCTnxdCbYZfoFICWG++mDA==}
+  ava@8.6.1:
+    resolution: {integrity: sha512-wb4Umq4es7RXDt0tFjEAWQ3MReG9THUD/z9ZzczM1H+UtCfVPg9CNPsSkUdKf81dAaHaLP9NxT9xLJfLMpCWJg==}
     engines: {node: ^22.20 || ^24.12 || >=26}
     hasBin: true
     peerDependencies:
@@ -2023,6 +2030,10 @@ packages:
 
   brace-expansion@5.1.4:
     resolution: {integrity: sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==}
+    engines: {node: 20 || >=22}
+
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
     engines: {node: 20 || >=22}
 
   braces@3.0.3:
@@ -2587,8 +2598,8 @@ packages:
     resolution: {integrity: sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==}
     engines: {node: 18 || 20 || >=22}
 
-  glob@15.0.3:
-    resolution: {integrity: sha512-jS0UFLp3y/7+mmgtCmiEx/MVMXZFkDZrXXBOKwRD12dDrFCH6LAu0m1Px+irJN2ZMkS6GDpl+SWNNbujFicajg==}
+  glob@15.0.12:
+    resolution: {integrity: sha512-Ahx4V6mD0SUirAdkdd/PyxUIsoO0GOJH2gdqqkd6/X/6dGVay2G64j9V3hcFMRFEhCPLdXE3UXjV6dmDaWfi6w==}
     engines: {node: 20 || >=22}
 
   glob@7.2.3:
@@ -3057,6 +3068,10 @@ packages:
     resolution: {integrity: sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==}
     engines: {node: 20 || >=22}
 
+  minimatch@11.0.23:
+    resolution: {integrity: sha512-WHiydKyU5ZyO/Oyu3Cvgzx/P6Gxh8B7Gef9f+AprkOKVyFkCFuxPxvf1zCG1RUiQ1XkKINqazRCtpQSWgAm4Hw==}
+    engines: {node: 20 || >=22}
+
   minimatch@3.1.5:
     resolution: {integrity: sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==}
 
@@ -3281,8 +3296,8 @@ packages:
     resolution: {integrity: sha512-Ie3c3F+7WJOUCr0r8V8uEunY5Sj4PGFDoBZvFw7JmHJs/+H5GZK+GsIM8tHMcZy7c27Zj+U1NOcVzqlC7tBJpg==}
     engines: {node: 18 || 20 || >=22}
 
-  path-scurry@4.1.1:
-    resolution: {integrity: sha512-OUNyapo6VSWqXnt5z4+jhcd6/f8wYPXsxSPPkZXCI6fNHj+2AQk4wmc1KzDMVTKdSMNFjUbTOQGam3WNMIQ+LQ==}
+  path-scurry@4.1.5:
+    resolution: {integrity: sha512-yVN2n74Tx+DidAeKDI3u4qjpzNdlbCKQOYZD9pXJ1AD2FiT/ND3t6Mgvh+bMob/wmJMvY3W2dxHHA39EYmx0NA==}
     engines: {node: 20 || >=22}
 
   picomatch@2.3.2:
@@ -3309,8 +3324,8 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier@3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -3483,8 +3498,8 @@ packages:
   sort-object-keys@2.1.0:
     resolution: {integrity: sha512-SOiEnthkJKPv2L6ec6HMwhUcN0/lppkeYuN1x63PbyPRrgSPIuBJCiYxYyvWRTtjMlOi14vQUCGUJqS6PLVm8g==}
 
-  sort-package-json@4.1.0:
-    resolution: {integrity: sha512-CI7HgkV5rCE5dbYYJMuXkxgiSLc3uJczff9ic3kHuY5QRYKUbfsDSKN4DjTpvqejdJEkKLusQ64ykTte5ypr1A==}
+  sort-package-json@4.2.1:
+    resolution: {integrity: sha512-il0DH6g0xvAu2QRIWoYk4DZr1ymc7+KppGyMnozJjP2QaWrezUsT18+FlZCObytoSMzenBP9I19lQzOmITv1Hw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -4268,6 +4283,8 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
+  '@isaacs/nonrecursive-glob-match@1.1.11': {}
+
   '@isaacs/string-locale-compare@1.1.0': {}
 
   '@keyv/bigmap@1.3.1(keyv@5.6.0)':
@@ -4686,9 +4703,9 @@ snapshots:
 
   '@streetsidesoftware/auto-resolve-map@1.0.1': {}
 
-  '@streetsidesoftware/markdown-toolkit@2.2.2(supports-color@9.4.0)':
+  '@streetsidesoftware/markdown-toolkit@2.2.3(supports-color@9.4.0)':
     dependencies:
-      '@streetsidesoftware/placeholders': 1.1.2
+      '@streetsidesoftware/placeholders': 1.1.3
       character-entities: 2.0.2
       remark-gfm: 4.0.1(supports-color@9.4.0)
       remark-parse: 11.0.0(supports-color@9.4.0)
@@ -4699,6 +4716,8 @@ snapshots:
       - supports-color
 
   '@streetsidesoftware/placeholders@1.1.2': {}
+
+  '@streetsidesoftware/placeholders@1.1.3': {}
 
   '@streetsidesoftware/unindent@1.0.1': {}
 
@@ -4909,7 +4928,7 @@ snapshots:
 
   async-sema@3.1.1: {}
 
-  ava@8.6.0(supports-color@9.4.0):
+  ava@8.6.1(supports-color@9.4.0):
     dependencies:
       '@vercel/nft': 1.11.22(supports-color@9.4.0)
       acorn: 8.19.2
@@ -4984,6 +5003,10 @@ snapshots:
       concat-map: 0.0.1
 
   brace-expansion@5.1.4:
+    dependencies:
+      balanced-match: 4.0.4
+
+  brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
 
@@ -5590,10 +5613,10 @@ snapshots:
       minipass: 7.1.3
       path-scurry: 3.0.3
 
-  glob@15.0.3:
+  glob@15.0.12:
     dependencies:
-      minimatch: 11.0.13
-      path-scurry: 4.1.1
+      minimatch: 11.0.23
+      path-scurry: 4.1.5
 
   glob@7.2.3:
     dependencies:
@@ -5729,7 +5752,7 @@ snapshots:
 
   inject-markdown@6.4.0(supports-color@9.4.0):
     dependencies:
-      '@streetsidesoftware/markdown-toolkit': 2.2.2(supports-color@9.4.0)
+      '@streetsidesoftware/markdown-toolkit': 2.2.3(supports-color@9.4.0)
       '@streetsidesoftware/placeholders': 1.1.2
       chalk: 6.0.1
       commander: 15.1.0
@@ -6243,6 +6266,11 @@ snapshots:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.1.4
 
+  minimatch@11.0.23:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.11
+      brace-expansion: 5.1.6
+
   minimatch@3.1.5:
     dependencies:
       brace-expansion: 1.1.22
@@ -6486,7 +6514,7 @@ snapshots:
       lru-cache: 11.6.0
       minipass: 7.1.3
 
-  path-scurry@4.1.1: {}
+  path-scurry@4.1.5: {}
 
   picomatch@2.3.2: {}
 
@@ -6506,7 +6534,7 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier@3.10.2: {}
+  prettier@3.10.3: {}
 
   pretty-ms@10.0.0: {}
 
@@ -6688,7 +6716,7 @@ snapshots:
 
   sort-object-keys@2.1.0: {}
 
-  sort-package-json@4.1.0:
+  sort-package-json@4.2.1:
     dependencies:
       detect-indent: 7.0.2
       detect-newline: 4.0.1
