@@ -41,7 +41,8 @@ targets:
       - src/legacy.txt
     format: plaintext
     targetDirectory: './dict'
-    compress: false
+    compress: true
+    keepUncompressed: true
     sort: true
 
   - name: python-common
