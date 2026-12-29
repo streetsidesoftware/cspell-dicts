@@ -7,6 +7,8 @@ targets:
       - src/additional-terms.txt
       - src/java-terms.txt
     format: trie3
+    compress: true
+    keepUncompressed: true
     targetDirectory: './dict'
     generateNonStrict: false
   # - name: java

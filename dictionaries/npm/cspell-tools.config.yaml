@@ -4,7 +4,8 @@ $schema: https://raw.githubusercontent.com/streetsidesoftware/cspell/main/packag
 targets:
   - name: npm
     targetDirectory: ./dict
-    compress: false
+    compress: true
+    keepUncompressed: true
     format: plaintext
     sources:
       - filename: src/npm.txt
