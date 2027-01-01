@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/streetsidesoftware/cspell/main/packages/cspell-tools/cspell-tools.config.schema.json
+
+targets:
+  - name: 'kk-kz'
+    sources:
+      - filename: 'src/hunspell-kk/dict/kk_KZ.dic'
+        # How many affix rules to chain onto a word. Higher adds word forms,
+        # but can make the build very slow or run out of memory.
+        # A full build takes about 10 minutes. Common Kazakh forms need two: plural or possessive, then case.
+        maxDepth: 2
+      - filename: 'src/additional_words.txt'
+    excludeWordsFrom: ['src/exclude_words.txt']
+    format: 'trie3'
+    targetDirectory: './dict'
+    generateNonStrict: true
+    compress: true
+    keepUncompressed: true
+checksumFile: true
