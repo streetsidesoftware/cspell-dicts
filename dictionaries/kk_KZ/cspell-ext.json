@@ -1,0 +1,26 @@
+{
+    "id": "kk-kz",
+    "version": "0.2",
+    "name": "Kazakh",
+    "description": "Kazakh dictionary (Cyrillic script)",
+    "readonly": true,
+    "dictionaryDefinitions": [
+        {
+            "name": "kk-kz",
+            "path": "./dict/kk-kz.trie.gz",
+            "description": "Kazakh dictionary (Cyrillic script)"
+        }
+    ],
+    "dictionaries": [],
+    "languageSettings": [
+        {
+            "languageId": "*",
+            "locale": "kk,kk-KZ",
+            "includeRegExpList": [],
+            "ignoreRegExpList": [],
+            "patterns": [],
+            "dictionaries": ["kk-kz"],
+            "dictionaryDefinitions": []
+        }
+    ]
+}

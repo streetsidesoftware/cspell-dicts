@@ -1,0 +1,40 @@
+{
+    "import": [
+        "../cspell-ext.json"
+    ],
+    "ignorePaths": [
+        "README.md",
+        "cspell.json",
+        "sample-sources.csv"
+    ],
+    "language": "kk,kk-KZ,en",
+    "patterns": [
+        {
+            "name": "pronunciation",
+            "pattern": "/(\\[|/)[^\\]/\\n]*[\\u0250-\\u02FF][^\\]/\\n]*(\\]|/)/gu",
+            "description": "A pronunciation, such as [sɪˈætəl], in Wikipedia articles."
+        }
+    ],
+    "ignoreRegExpList": [
+        "pronunciation"
+    ],
+    "words": [
+        "Сиэ́тл",
+        "Сиэттл",
+        "Сиетл",
+        "Сиатл",
+        "Кинг",
+        "Пьюджет",
+        "Дуамиш",
+        "Сугуамиш",
+        "округының",
+        "тағыда"
+    ],
+    "overrides": [
+        {
+            "filename": "sample-words-in-dictionary.txt",
+            "language": "kk,kk-KZ",
+            "languageId": "*"
+        }
+    ]
+}
